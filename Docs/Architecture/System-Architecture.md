@@ -56,10 +56,12 @@ implementation and internal interfaces are private. See
 ## System interface and Standway
 
 Userland components request kernel services through the defined System API.
-Low-level binary details are not published. Standway is planned as the
-application-facing API for 0.19 and is not part of the 0.18 system.
+Low-level binary details are not published. Standway is the application-facing
+API above the System API. It is not part of the 0.18 system and is under active
+development for 0.19 Pequita.
 
-See [System Interface](../ABI/Syscall-ABI.md).
+See [System Interface](../ABI/Syscall-ABI.md) and the
+[0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md).
 
 ## Resources and handles
 
@@ -132,7 +134,8 @@ the published public interface.
 - bounded kernel resources;
 - no persistent filesystem in 0.18;
 - no general third-party driver model;
-- no Standway, native application loader, or desktop;
+- no Standway in 0.18 (under development for 0.19), native application loader,
+  or desktop;
 - limited physical-hardware validation.
 
 ## Related documentation

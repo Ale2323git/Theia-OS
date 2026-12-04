@@ -1,10 +1,11 @@
 # Development Status
 
-The documented history of Theia OS records **0.18 System API Foundation** as a
-milestone. This page describes the recorded maturity, evidence, and limits of
-that milestone; it is not a release announcement.
+The public release line records **0.18 System API Foundation** as the latest
+completed and publicly released version. This page describes its recorded
+maturity, evidence, and limits, and the current development status of
+**0.19 — Pequita**, which is officially under active development.
 
-## Documented milestone
+## Latest public release — 0.18
 
 | Item | Status |
 | --- | --- |
@@ -18,6 +19,40 @@ that milestone; it is not a release announcement.
 | Distribution | Complete `.img` images through GitHub Releases |
 | Source | Private |
 | Maturity | Foundational; not production-ready |
+
+## Current development line — 0.19 Pequita
+
+Version 0.19 is officially under active development with **Standway
+Foundation** as its main objective. It is not released and has no announced
+release date.
+
+Standway is the application-facing API above the System API. Applications are
+intended to consume it through `<standway.h>` rather than through internal kernel
+interfaces or raw system-call details.
+
+Completed and validated Standway components in the 0.19 development line:
+
+- Core Foundation — complete.
+- Runtime Foundation — complete.
+- Process Foundation — complete.
+- Handle Module — complete.
+- Synchronization Module — complete.
+- IPC Module — complete.
+- IPC Cross-Task Extension — complete.
+
+A validated IPC cross-task milestone exercised two independent OS tasks and two
+communication channels, covering publication, discovery, authorized access,
+bidirectional communication, ownership, and cleanup.
+
+Remaining Standway modules for 0.19:
+
+- Time Module — pending.
+- Diagnostics Module — pending.
+- System Information Module — pending.
+
+These pending modules are not completed and are not publicly available as part
+of a release. See the
+[0.19 development announcement](Theia-OS-0.19-Development-Announcement.md).
 
 ## Status vocabulary
 
@@ -64,7 +99,7 @@ A virtual-machine boot is not the same as physical-hardware validation.
 | Mashel | Implemented; verified in reference environment | Banner and prompt verified; full command matrix limited |
 | Text Output | Implemented; verified in reference environment | Text output through public service |
 | Physical hardware | Limited validation | Not broadly claimed |
-| Standway | Planned | 0.19, codename Pequita |
+| Standway | Under active development | 0.19 Pequita; foundation components complete, Time/Diagnostics/System Information pending |
 | Filesystem | Planned | Theia NTFS and Theia NTRD not implemented in 0.18 |
 | Ring 1/Ring 2 availability | Deferred | Until HAL Foundation |
 | Mihriban | Deferred | No application support yet |
@@ -84,8 +119,9 @@ A virtual-machine boot is not the same as physical-hardware validation.
 - exhaustive command-by-command Mashel interaction on the final image;
 - sustained long-duration behavior;
 - security hardening against a determined local attacker;
-- planned 0.19+ features, filesystems, HAL Foundation, Program Foundation, or
-  Mihriban as implemented capabilities.
+- pending 0.19 modules (Time, Diagnostics, System Information), later
+  filesystems, HAL Foundation, Program Foundation, or Mihriban as implemented
+  capabilities.
 
 ## Known limitations
 
@@ -94,7 +130,8 @@ A virtual-machine boot is not the same as physical-hardware validation.
 - bounded kernel resources;
 - no persistent filesystem in 0.18;
 - no demand paging, swap, or file-backed memory;
-- no Standway, native application loader, package manager, installer, or SDK;
+- no Standway in the released 0.18 system (under development for 0.19), no
+  native application loader, package manager, installer, or SDK;
 - no general third-party driver model;
 - no POSIX, Linux, Unix, or Windows compatibility;
 - no public source or buildable source tree;
@@ -115,8 +152,8 @@ A virtual-machine boot is not the same as physical-hardware validation.
 - preserve the public System API boundary;
 - maintain clear distinction between implemented, planned, deferred, and
   historical items;
-- prepare documentation for planned 0.19+ work without presenting it as
-  implemented.
+- document 0.19 development status without presenting pending modules or
+  planned 0.20+ work as implemented.
 
 ## Related documentation
 
@@ -124,6 +161,7 @@ A virtual-machine boot is not the same as physical-hardware validation.
 - [Build and Validation](Build-and-Validation.md)
 - [Roadmap](Roadmap.md)
 - [Version History](Version-History.md)
+- [0.19 Development Announcement](Theia-OS-0.19-Development-Announcement.md)
 - [Architecture Overview](../Architecture/Overview.md)
 
 ---

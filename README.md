@@ -8,7 +8,9 @@
 
 **An independent operating system built from the ground up.**
 
-**Version 0.18 · System API Foundation · Historical milestone · Proprietary software**
+**Version 0.18 — System API Foundation · Latest public release · Proprietary software**
+
+**Version 0.19 — Pequita · Standway Foundation · Officially under active development**
 
 Theia OS is an independent operating system with its own kernel, native boot
 path, system architecture, System API, and user environment. It is not a Linux
@@ -39,7 +41,8 @@ source tree. Bootable images are distributed through
 | Tasks | The system schedules Tasks, not executables |
 | Communication | Bounded message ports and synchronization objects |
 | Storage | Theia NTFS planned as the primary persistent filesystem |
-| Documented historical milestone | 0.18 System API Foundation |
+| Latest public release | 0.18 System API Foundation |
+| Current development | 0.19 Pequita — Standway Foundation |
 | Maturity | Foundational; not production-ready |
 | Source | Private; no source distribution |
 
@@ -88,6 +91,23 @@ POSIX, Unix, Linux, or Windows compatibility.
 See [Features](Docs/Introduction/Features.md) and
 [Development Status](Docs/Development/Development-Status.md) for status details.
 
+## Current development: 0.19 — Pequita
+
+Version 0.19 is officially under active development, with **Standway
+Foundation** as its main objective. Several Standway foundation components are
+already complete and validated, including the Core, Runtime, Process, Handle,
+Synchronization, and IPC foundations, together with a validated IPC cross-task
+extension.
+
+Standway is the application-facing API through which applications will use
+operating-system services without depending on internal kernel interfaces or raw
+system-call details. The Time, Diagnostics, and System Information modules remain
+outstanding.
+
+Version 0.19 is not released. See the
+[0.19 development announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md)
+and [Development Status](Docs/Development/Development-Status.md).
+
 ## Architecture overview
 
 1. **Firmware and native boot.** The firmware starts the Theia boot path, which
@@ -111,8 +131,9 @@ Continue with the [Architecture Overview](Docs/Architecture/Overview.md),
 
 The System API is the authorized way for Ring 3 components to request kernel
 services. Its eight public areas are System, Diagnostics, Text Output, Memory,
-Handle, Task, Synchronization, and IPC. Standway is planned as the separate
-application-facing API above it.
+Handle, Task, Synchronization, and IPC. Standway is the separate
+application-facing API above it; it is not part of 0.18 and is under active
+development for 0.19.
 
 Low-level binary details and internal interfaces are not published. See
 [System API](Docs/System-API/System-API.md) and the
@@ -128,17 +149,32 @@ See [Build and Validation](Docs/Development/Build-and-Validation.md).
 
 ## Roadmap
 
-| Version | Theme | Status |
-| --- | --- | --- |
-| 0.18 | System API Foundation | Historical milestone |
-| 0.19 | Standway, codename Pequita | Planned |
-| 0.20 | Filesystem Foundation | Planned |
-| 0.21–0.23 | Filesystem maturation | Planned |
-| 0.24 | Program Foundation, Loader and Executor | Planned |
-
-This order is a project decision. No delivery dates are published. Ring 1 and
-Ring 2 remain deferred until HAL Foundation, and Mihriban remains deferred while
-application support does not exist. See [Roadmap](Docs/Development/Roadmap.md).
+| Version | Milestone / Objective | Codename | Status |
+|---|---|---|---|
+| 0.1 | Proof of Boot | — | Historical |
+| 0.2 | Kernel Foundation | — | Historical |
+| 0.3 | Init Foundation | — | Historical |
+| 0.4 | Console Foundation | — | Historical |
+| 0.5 | Functional Console | — | Historical |
+| 0.6 | Timer Foundation | — | Historical |
+| 0.7 | Kernel Time | — | Historical |
+| 0.8 | Memory Foundation | — | Historical |
+| 0.9 | Memory Region Manager | — | Historical |
+| 0.10 | Memory Allocator Foundation | — | Historical |
+| 0.11 | Console Input Foundation | — | Historical |
+| 0.12 | Console Input & Parsing | — | Historical |
+| 0.13 | Console Command System | — | Historical |
+| 0.14 | Console Interaction | — | Historical |
+| 0.15 | Full ASCII / Basic Closed | — | Historical |
+| 0.16 | Allocator Complete & Complete Shutdown | — | Historical |
+| 0.17 | Scheduler Foundation | — | Historical |
+| 0.18 | System API Foundation & Syscalls Foundation Complete | — | Released |
+| 0.19 | Standway Foundation | Pequita | In Development |
+| 0.20 | Filesystem Foundation | Gina | Planned |
+| 0.21 | Filesystem Read | Pelusa | Planned |
+| 0.22 | Filesystem Write | Loba | Planned |
+| 0.23 | Filesystem Complete | Camila | Planned |
+| 0.24 | Program Foundation | Mufasa | Planned |
 
 ## Downloads and releases
 
@@ -171,6 +207,7 @@ For a practical overview, see
 | System interface | [System Interface](Docs/ABI/Syscall-ABI.md) | Public overview; low-level details are private |
 | Installation | [Running Theia OS](Docs/Installation/Running-Theia-OS.md) | Booting a published image |
 | Development | [Development Status](Docs/Development/Development-Status.md) | Maturity, evidence, and limits |
+| Development | [0.19 Development Announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) | Official 0.19 status and Standway progress |
 | Development | [Build and Validation](Docs/Development/Build-and-Validation.md) | General statement about the internal build process |
 | Development | [Roadmap](Docs/Development/Roadmap.md) | Version order and planning principles |
 | Development | [Version History](Docs/Development/Version-History.md) | Recorded milestones |

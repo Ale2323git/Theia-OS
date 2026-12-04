@@ -32,10 +32,13 @@ another operating system.
 | Kernel services | Resources, IPC, synchronization, diagnostics | [Kernel Architecture](Kernel-Architecture.md) |
 | System API | Authorized userland boundary with eight service areas | [System API](../System-API/System-API.md) |
 | System interface | Public overview; low-level details are private | [System Interface](../ABI/Syscall-ABI.md) |
+| Standway | Application-facing API above the System API; under development for 0.19 | [0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md) |
 | Ring 3 userland | Init and Mashel | [System Architecture](System-Architecture.md) |
 | User environment | Mashel commands and text output | [Mashel](../Components/Mashel.md) |
 
-The layers are parts of one operating system, not independent products.
+The layers are parts of one operating system, not independent products. The
+Standway layer is under development for 0.19 and is not part of the released
+0.18 system.
 
 ## Kernel model
 
@@ -89,9 +92,11 @@ The System API has eight areas: System, Diagnostics, Text Output, Memory,
 Handle, Task, Synchronization, and IPC. Its public surface is available to
 authorized userland; the privileged implementation remains private.
 
-Standway is the planned application-facing API and is not part of 0.18. See
-[System API](../System-API/System-API.md) and
-[System Interface](../ABI/Syscall-ABI.md).
+Standway is the application-facing API above the System API. It is not part of
+0.18 and is under active development for 0.19 Pequita. See
+[System API](../System-API/System-API.md),
+[System Interface](../ABI/Syscall-ABI.md), and the
+[0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md).
 
 ## Boot and initialization
 
@@ -121,7 +126,8 @@ The kernel never skips Init to start Mashel directly. See
 - BIOS boot, not UEFI;
 - bounded kernel resources;
 - no persistent filesystem in 0.18;
-- no Standway, native application loader, or desktop;
+- no Standway in 0.18 (under development for 0.19), native application loader,
+  or desktop;
 - no general third-party driver model;
 - limited physical-hardware validation;
 - not production-ready.

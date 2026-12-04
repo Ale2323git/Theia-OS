@@ -11,8 +11,10 @@ capacity. Tasks use it to exchange defined messages and to request and return
 results. A task that cannot proceed waits through the scheduler instead of
 polling.
 
-Access is based on ownership and explicit authorization. There is no global
-userland namespace for these channels.
+Access is based on ownership and explicit authorization. In the released 0.18
+system there is no global userland namespace for these channels. The 0.19
+Standway development line adds named channel publication and discovery for
+authorized tasks; it is under active development and is not part of 0.18.
 
 ## Synchronization objects
 
@@ -38,7 +40,7 @@ system state.
 
 - bounded message capacity;
 - bounded object counts;
-- no general userland channel namespace;
+- no general userland channel namespace in 0.18;
 - no priority inheritance;
 - shared memory is subject to explicit memory-sharing rules.
 
@@ -47,6 +49,7 @@ system state.
 - [System Architecture](../Architecture/System-Architecture.md)
 - [Kernel Architecture](../Architecture/Kernel-Architecture.md)
 - [System API](../System-API/System-API.md)
+- [0.19 Development Announcement](../Development/Theia-OS-0.19-Development-Announcement.md)
 - [Mashel](Mashel.md)
 - [Process Management](Process-Management.md)
 

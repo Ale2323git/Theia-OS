@@ -1,8 +1,9 @@
 # Features
 
-This page describes Theia OS as of the documented **0.18 System API
-Foundation** line. It separates implemented capabilities from limited
-validation, planned work, deferred decisions, and absent features.
+This page describes Theia OS as of the latest released **0.18 System API
+Foundation** line and the current development line, **0.19 — Pequita**. It
+separates implemented capabilities from limited validation, work under active
+development, planned work, deferred decisions, and absent features.
 
 Status vocabulary is defined in
 [Development Status](../Development/Development-Status.md).
@@ -14,6 +15,7 @@ Status vocabulary is defined in
 | **Implemented** | Present in the documented system. |
 | **Verified** | Exercised in the documented validation of the published image. |
 | **Limited validation** | Present, but validation is incomplete at the relevant level. |
+| **Under development** | Approved and actively being implemented; not released. |
 | **Planned** | Approved direction; not implemented and not dated. |
 | **Deferred** | Intentionally outside the current scope. |
 | **Not implemented** | Absent from the documented 0.18 line. |
@@ -72,7 +74,9 @@ The API has eight implemented areas:
 The public boundary is the System API. Internal and privileged interfaces are
 not userland APIs. Low-level binary details are private.
 
-Standway is the planned application-facing API and is not part of 0.18.
+Standway is the application-facing API above the System API. It is not part of
+0.18 and is under active development for 0.19 — see the
+[0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md).
 
 ## Verification position
 
@@ -89,10 +93,39 @@ Physical-hardware validation remains limited. A virtual-machine boot is not the
 same as hardware validation. See
 [Development Status](../Development/Development-Status.md).
 
+## In development — 0.19 Pequita
+
+Version 0.19 is officially under active development, with **Standway
+Foundation** as its main objective. Standway is the application-facing API above
+the System API; applications are intended to consume it through `<standway.h>`.
+It is not part of the released 0.18 system and is not yet released.
+
+Completed and validated Standway components in the 0.19 development line:
+
+- Core Foundation — complete.
+- Runtime Foundation — complete.
+- Process Foundation — complete.
+- Handle Module — complete.
+- Synchronization Module — complete.
+- IPC Module — complete.
+- IPC Cross-Task Extension — complete.
+
+The validated IPC cross-task milestone exercised two independent OS tasks and
+two communication channels, covering publication, discovery, authorized access,
+bidirectional communication, ownership, and cleanup. It is an engineering
+milestone, not a claim that every Standway function or IPC scenario is complete.
+
+Remaining Standway modules, not completed:
+
+- Time Module — pending.
+- Diagnostics Module — pending.
+- System Information Module — pending.
+
+See the
+[0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md).
+
 ## Planned
 
-- **0.19 — Standway, codename Pequita.** Separate application-facing API above
-  the System API. Not implemented.
 - **0.20 — Filesystem Foundation.** Foundation for Theia NTFS. Not implemented.
 - **0.21–0.23 — Filesystem maturation.** Planned follow-on filesystem work.
 - **0.24 — Program Foundation.** Planned Loader and Executor.
@@ -124,6 +157,7 @@ same as hardware validation. See
 - [Development Status](../Development/Development-Status.md)
 - [Roadmap](../Development/Roadmap.md)
 - [System API](../System-API/System-API.md)
+- [0.19 Development Announcement](../Development/Theia-OS-0.19-Development-Announcement.md)
 - [Build and Validation](../Development/Build-and-Validation.md)
 
 ---

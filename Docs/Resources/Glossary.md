@@ -124,6 +124,11 @@ Tasks.
 **Program Foundation**
 Planned 0.24 milestone introducing Loader and Executor support.
 
+**Public Interface**
+The documented, stable surface of Standway that applications are intended to
+use. It is the contract between applications and the platform. Part of the 0.19
+development line; not released.
+
 ## R
 
 **Ring 0**
@@ -144,13 +149,31 @@ Kernel component that selects Tasks and manages their execution state.
 **Semaphore**
 Counting synchronization object.
 
+**Specialized modules**
+Focused Standway components that implement distinct areas of the public
+interface. Part of the 0.19 development line; not released.
+
 **Standway**
-Planned application-facing API for 0.19, codename Pequita. Not implemented in
-0.18.
+Application-facing API for 0.19, codename Pequita, under active development. It
+sits above the System API and is intended to be consumed through `<standway.h>`.
+It is not part of the released 0.18 system and is not yet released.
+
+**Standway Foundation**
+The main objective of version 0.19: the completed and validated foundation for
+Standway. Under active development; not released.
+
+**Standway Runtime**
+The runtime environment that manages Standway state for an application and
+connects the public interface to the underlying services. Part of the 0.19
+development line; not released.
 
 **System API**
 Authorized userland interface to kernel services. It has eight areas: System,
 Diagnostics, Text Output, Memory, Handle, Task, Synchronization, and IPC.
+
+**System API Backend**
+The layer through which Standway reaches the authorized System API of the
+operating system. Part of the 0.19 development line; not released.
 
 **System image**
 Separately loaded system component such as Init or Mashel.
@@ -199,6 +222,7 @@ The Ring 3 part of the system, including Init, Mashel, and user tasks.
 - [System Interface](../ABI/Syscall-ABI.md)
 - [Mashel](../Components/Mashel.md)
 - [Development Status](../Development/Development-Status.md)
+- [0.19 Development Announcement](../Development/Theia-OS-0.19-Development-Announcement.md)
 
 ---
 
