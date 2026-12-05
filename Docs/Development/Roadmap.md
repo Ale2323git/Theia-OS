@@ -240,10 +240,10 @@ The following Standway foundation components are complete and validated:
 - Synchronization
 - IPC
 - IPC Cross-Task extension
+- Time
 
 The following modules remain pending:
 
-- Time
 - Diagnostics
 - System Information
 

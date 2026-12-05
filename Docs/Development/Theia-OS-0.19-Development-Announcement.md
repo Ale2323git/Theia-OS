@@ -62,11 +62,11 @@ The development baseline below reflects completed and validated Standway work.
 | Synchronization Module | Complete |
 | IPC Module | Complete |
 | IPC Cross-Task Extension | Complete |
+| Time Module | Complete |
 
 ### IPC cross-task milestone
 
-A particularly important milestone is the validation of communication between
-two independent OS tasks. The implementation supports:
+A particularly important milestone is the validation of communication between two independent OS tasks. The implementation supports:
 
 - channel publication;
 - channel discovery;
@@ -80,17 +80,12 @@ The real Ring 3 validation completed with:
 total=8 passed=8 failed=0 finished=1
 ```
 
-That validation exercised two independent OS tasks and two communication
-channels. It is presented here as a verified engineering milestone for the IPC
-work. It is not a claim that every Standway function or every IPC scenario is
-complete.
+That validation exercised two independent OS tasks and two communication channels. It is presented here as a verified engineering milestone for the IPC work. It is not a claim that every Standway function or every IPC scenario is complete.
 
 ### Remaining Standway modules
 
-The following modules are part of the remaining development work for Standway
-Foundation and are not yet completed:
+The following modules remain under development for Standway Foundation:
 
-- Time Module — pending.
 - Diagnostics Module — pending.
 - System Information Module — pending.
 
@@ -99,9 +94,8 @@ They are not described as completed or publicly available.
 ## Scope of this announcement
 
 This announcement communicates active development, not release readiness.
-Version 0.19 is not available for users, and completed components describe
-engineering progress inside the version 0.19 line. The remaining modules above,
-and the validation of the full 0.19 scope, are still outstanding.
+
+Version 0.19 is not available for users. The completed components describe validated engineering progress within the version 0.19 development line. Diagnostics and System Information remain outstanding, and validation of the complete 0.19 scope is still pending.
 
 ## Availability
 
