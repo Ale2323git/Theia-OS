@@ -109,6 +109,8 @@ Completed and validated Standway components in the 0.19 development line:
 - Synchronization Module — complete.
 - IPC Module — complete.
 - IPC Cross-Task Extension — complete.
+- Time Module — complete.
+- Diagnostics Module — complete.
 
 The validated IPC cross-task milestone exercised two independent OS tasks and
 two communication channels, covering publication, discovery, authorized access,
@@ -117,8 +119,6 @@ milestone, not a claim that every Standway function or IPC scenario is complete.
 
 Remaining Standway modules, not completed:
 
-- Time Module — pending.
-- Diagnostics Module — pending.
 - System Information Module — pending.
 
 See the

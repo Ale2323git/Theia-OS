@@ -93,7 +93,9 @@ See [Features](Docs/Introduction/Features.md) and
 
 ## Current development: 0.19 — Pequita
 
-Version 0.19 is officially under active development, with **Standway Foundation** as its main objective. The following Standway foundation components are complete and validated:
+Version 0.19 is officially under active development, with **Standway Foundation** as its main objective.
+
+The following Standway foundation components are complete and validated:
 
 - Core
 - Runtime
@@ -103,12 +105,12 @@ Version 0.19 is officially under active development, with **Standway Foundation*
 - IPC
 - IPC Cross-Task extension
 - Time
+- Diagnostics
 
 Standway is the application-facing API through which applications will use operating-system services without depending on internal kernel interfaces or raw system-call details.
 
-The following modules remain outstanding:
+The following module remains outstanding:
 
-- Diagnostics
 - System Information
 
 Version 0.19 is not released. See the [0.19 development announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) and [Development Status](Docs/Development/Development-Status.md).
@@ -180,6 +182,8 @@ See [Build and Validation](Docs/Development/Build-and-Validation.md).
 | 0.22 | Filesystem Write | Loba | Planned |
 | 0.23 | Filesystem Complete | Camila | Planned |
 | 0.24 | Program Foundation | Mufasa | Planned |
+| 0.25 | Drivers Foundation | Baran (proposed) | Planned |
+| 0.26 | HAL Foundation | Mihriban (proposed) | Planned |
 
 ## Downloads and releases
 

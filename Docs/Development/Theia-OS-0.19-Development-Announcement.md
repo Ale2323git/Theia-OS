@@ -63,6 +63,7 @@ The development baseline below reflects completed and validated Standway work.
 | IPC Module | Complete |
 | IPC Cross-Task Extension | Complete |
 | Time Module | Complete |
+| Diagnostics Module | Complete |
 
 ### IPC cross-task milestone
 
@@ -86,7 +87,6 @@ That validation exercised two independent OS tasks and two communication channel
 
 The following modules remain under development for Standway Foundation:
 
-- Diagnostics Module — pending.
 - System Information Module — pending.
 
 They are not described as completed or publicly available.

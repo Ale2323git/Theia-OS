@@ -333,6 +333,8 @@ The following components and extensions have been completed and validated in the
 | Synchronization Module | Complete |
 | IPC Module | Complete |
 | IPC Cross-Task Extension | Complete |
+| Time Module | Complete |
+| Diagnostics Module | Complete |
 
 The IPC Cross-Task Extension expands IPC functionality to support communication between independent operating system tasks through the application-facing Standway interface.
 
@@ -342,8 +344,6 @@ The following Standway modules remain pending:
 
 | Module | Status |
 |---|---|
-| Time | Pending |
-| Diagnostics | Pending |
 | System Information | Pending |
 
 Version 0.19 remains in development until the planned Standway Foundation milestone is completed.
@@ -365,8 +365,8 @@ They are planned milestones and must not be interpreted as completed development
 | 0.22 | Loba | Filesystem Write | Planned |
 | 0.23 | Camila | Filesystem Complete | Planned |
 | 0.24 | Mufasa | Program Foundation | Planned |
-| 0.25 | — | Drivers Foundation | Planned |
-| 0.26 | — | HAL Foundation | Planned |
+| 0.25 | Baran (proposed) | Drivers Foundation | Planned |
+| 0.26 | Mihriban (proposed) | HAL Foundation | Planned |
 
 ### 0.20 — Gina: Filesystem Foundation
 
@@ -414,15 +414,15 @@ Its planned scope includes the foundations of:
 
 This milestone is intended to establish the operating system foundations required for loading and executing native applications.
 
-### 0.25 — Drivers Foundation
+### 0.25 — Baran (proposed): Drivers Foundation
 
 Version 0.25 will establish the Drivers Foundation.
 
 It represents the planned development stage dedicated to establishing the operating system's driver foundation.
 
-No codename is currently assigned to this version.
+No codename is currently assigned to this version, and its development position is proposed rather than confirmed.
 
-### 0.26 — HAL Foundation
+### 0.26 — Mihriban (proposed): HAL Foundation
 
 Version 0.26 will establish the Hardware Abstraction Layer (HAL) Foundation.
 
@@ -432,7 +432,7 @@ HAL Foundation is also the decision gate for the general availability of Ring 1 
 
 Their broader availability remains deferred until the required HAL foundation has been established.
 
-No codename is currently assigned to this version.
+No codename is currently assigned to this version, and its development position is proposed rather than confirmed.
 
 ## Deferred Development Areas
 

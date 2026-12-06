@@ -241,10 +241,10 @@ The following Standway foundation components are complete and validated:
 - IPC
 - IPC Cross-Task extension
 - Time
+- Diagnostics
 
 The following modules remain pending:
 
-- Diagnostics
 - System Information
 
 The Runtime separates the public interface from the System API backend. Standway is not part of the released 0.18 system.
@@ -329,6 +329,7 @@ No implementation or development progress is claimed at this stage.
 
 ### 0.25 — Drivers Foundation
 
+**Codename:** Baran (proposed)
 **Status:** Planned
 
 #### Presentation
@@ -341,6 +342,7 @@ No implementation or development progress is claimed at this stage.
 
 ### 0.26 — HAL Foundation
 
+**Codename:** Mihriban (proposed)
 **Status:** Planned
 
 #### Presentation

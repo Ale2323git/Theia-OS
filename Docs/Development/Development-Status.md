@@ -33,13 +33,13 @@ Completed and validated Standway components in the 0.19 development line:
 - IPC Module — complete.
 - IPC Cross-Task Extension — complete.
 - Time Module — complete.
+- Diagnostics Module — complete.
 
 
 A validated IPC cross-task milestone exercised two independent OS tasks and two communication channels, covering publication, discovery, authorized access, bidirectional communication, ownership, and cleanup.
 
 Remaining Standway modules for 0.19:
 
-- Diagnostics Module — pending.
 - System Information Module — pending.
 
 These pending modules are not completed and are not publicly available as part of a release. See the [0.19 development announcement](Theia-OS-0.19-Development-Announcement.md).
