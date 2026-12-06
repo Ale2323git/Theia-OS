@@ -42,8 +42,8 @@ No delivery dates are published.
 | 0.22 | Filesystem Write | Loba | Planned |
 | 0.23 | Filesystem Complete | Camila | Planned |
 | 0.24 | Program Foundation | Mufasa | Planned |
-| 0.25 | Drivers Foundation | — | Planned |
-| 0.26 | HAL Foundation | — | Planned |
+| 0.25 | Drivers Foundation | Baran (proposed) | Planned |
+| 0.26 | HAL Foundation | Mihriban (proposed) | Planned |
 
 Starting with version 0.19, Theia OS versions are assigned official codenames. Versions 0.18 and earlier do not have official codenames.
 
