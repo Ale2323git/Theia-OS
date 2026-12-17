@@ -2,9 +2,7 @@
 
 ## Pre-release Prepared — Not Yet Published
 
-**Release status:** Theia OS **0.18.1** remains the latest publicly released stable version. Theia OS **0.19 — Pequita** has completed its current development validation milestone, and its **0.19.0-pre.1** pre-release materials have been prepared locally.
-
-The pre-release has not been published. No public availability date has been announced or promised.
+**Release status:** Theia OS **0.18.1** remains the latest publicly released stable version. Theia OS **0.19 — Pequita** has completed its current development validation milestone, and its **0.19.0-pre.1** pre-release is publicly available as a pre-release.
 
 This page records the current public development status of version 0.19. It describes verified engineering progress without disclosing private implementation details.
 
@@ -16,7 +14,7 @@ This page records the current public development status of version 0.19. It desc
 - The current approved Standway public interface contains 89 functions across 11 modules.
 - The final audited validation matrix completed successfully: 81 of 81 steps passed.
 - A production BIOS/QEMU boot validation confirmed the kernel, Mufasa, and Mashel startup sequence.
-- Version 0.19.0-pre.1 has been prepared locally but has not been published.
+- Version 0.19.0-pre.1 is publicly available as a pre-release.
 - No release date is promised.
 
 ## Standway Foundation
@@ -151,7 +149,7 @@ These limitations are documented and are not counted as successful executions.
 
 This announcement communicates the verified development and validation status of version 0.19.
 
-The current development milestone has passed its defined validation matrix, and the `0.19.0-pre.1` pre-release materials have been prepared locally.
+The current development milestone has passed its defined validation matrix, and the `0.19.0-pre.1` pre-release is publicly available as a pre-release.
 
 However, version 0.19 is not yet publicly available. The pre-release has not been published, and no public release date has been announced.
 

@@ -36,7 +36,7 @@ No delivery dates are published.
 | 0.16 | Allocator Complete & Complete Shutdown | — | Historical |
 | 0.17 | Scheduler Foundation | — | Historical |
 | 0.18 | Syscalls Foundation & System API Foundation | — | Latest public release |
-| 0.19 | Standway Foundation | Pequita | Pre-release prepared; not published |
+| 0.19 | Standway Foundation | Pequita | Pre-release publicly available |
 | 0.20 | Filesystem Foundation | Gina | Planned |
 | 0.21 | Filesystem Read | Pelusa | Planned |
 | 0.22 | Filesystem Write | Loba | Planned |
@@ -292,9 +292,9 @@ Production QEMU boot validation confirmed that the kernel booted, Mufasa started
 
 #### Development Notes
 
-The `0.19.0-pre.1` pre-release materials have been prepared locally, including validation evidence and documentation.
+The `0.19.0-pre.1` pre-release is publicly available as a pre-release, including release notes, validation evidence, and documentation.
 
-The pre-release has not been published. Version 0.18.1 remains the latest publicly released stable version.
+Version 0.18.1 remains the latest publicly released stable version.
 
 See the [0.19 development announcement](Theia-OS-0.19-Development-Announcement.md).
 

@@ -137,7 +137,7 @@ Their production boundaries preserve the separation between user applications an
 
 ### Pre-release status
 
-The `0.19.0-pre.1` pre-release materials have been prepared locally but have not been published.
+The `0.19.0-pre.1` pre-release is publicly available as a pre-release.
 
 Version 0.19 is a completed development milestone, not yet a public release. No public release date has been announced.
 

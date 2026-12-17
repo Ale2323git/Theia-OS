@@ -24,7 +24,7 @@ Version 0.18.1 is a maintenance release. It corrected a VirtualBox triple-fault 
 
 Version 0.19 has completed its current development validation milestone. Its main objective, **Standway Foundation**, is implemented and integrated with Mufasa and Mashel.
 
-The version is not yet publicly released. Its `0.19.0-pre.1` pre-release materials have been prepared locally, but have not been published. No release date has been announced.
+The version is not yet publicly released as a stable release. Its `0.19.0-pre.1` pre-release is publicly available as a pre-release. No release date for 0.19 final has been announced.
 
 Standway is the application-facing API above the System API. Applications consume it through `<standway.h>` rather than depending directly on internal kernel interfaces or raw system-call details.
 

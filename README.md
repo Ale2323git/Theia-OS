@@ -44,7 +44,7 @@ source tree. Bootable images are distributed through
 | Storage | Theia NTFS planned as the primary persistent filesystem |
 | Latest public release | 0.18.1 |
 | Current development | 0.19 Pequita — Standway Foundation |
-| Pre-release status | 0.19.0-pre.1 prepared locally; not published |
+| Pre-release status | 0.19.0-pre.1 publicly available as a pre-release |
 | Maturity | Foundational; not production-ready |
 | Source | Private; no source distribution |
 
@@ -178,9 +178,9 @@ The validation record retains the following limitations:
 
 ### Pre-release status
 
-Version `0.19.0-pre.1` has been prepared locally, including release notes, validation evidence, and documentation.
+Version `0.19.0-pre.1` is publicly available as a pre-release, including release notes, validation evidence, and documentation.
 
-It has not been published. Version 0.18.1 remains the latest publicly released stable version.
+Version 0.18.1 remains the latest publicly released stable version.
 
 See the [0.19 development announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) and [Development Status](Docs/Development/Development-Status.md).
 

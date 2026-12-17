@@ -32,7 +32,7 @@ The latest completed development milestone is **0.19 — Pequita**.
 
 The latest publicly released stable version is **0.18.1**.
 
-Version 0.19 has completed its defined development and validation milestones. Its `0.19.0-pre.1` pre-release materials have been prepared locally but have not been published.
+Version 0.19 has completed its defined development and validation milestones. Its `0.19.0-pre.1` pre-release is publicly available as a pre-release.
 
 Versions 0.20 and later belong to the planned development roadmap.
 
@@ -384,7 +384,7 @@ These limitations are preserved in the development verification documentation.
 
 ### Pre-release State
 
-The `0.19.0-pre.1` pre-release materials have been prepared locally.
+The `0.19.0-pre.1` pre-release is publicly available as a pre-release.
 
 Version 0.19 is a completed development milestone, but it is not yet a public release.
 
@@ -514,7 +514,7 @@ A development milestone recorded in this document does not automatically indicat
 
 Version **0.18.1** is the latest publicly released stable version.
 
-Version **0.19 — Pequita** has completed its defined development and validation milestones. Its `0.19.0-pre.1` pre-release materials have been prepared locally but have not been published.
+Version **0.19 — Pequita** has completed its defined development and validation milestones. Its `0.19.0-pre.1` pre-release is publicly available as a pre-release.
 
 The public repository contains documentation and release artifacts. It does not distribute the private source code or buildable source trees.
 
