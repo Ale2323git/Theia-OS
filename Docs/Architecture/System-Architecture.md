@@ -13,7 +13,7 @@ together.
 | Kernel | Processor, memory, tasks, resources, communication, synchronization, diagnostics | Ring 0 |
 | Boot coordinator | Mandatory handoff role documented as `initland` | Kernel-controlled boot path |
 | System API | Authorized kernel-service boundary | Public userland surface / private privileged implementation |
-| Init | First Ring 3 system component; starts Mashel | Ring 3 |
+| Mufasa | First Ring 3 system component; starts Mashel | Ring 3 |
 | Mashel | Official interactive console component | Ring 3 |
 | Diagnostics | Logging, state, time, uptime, and results | Ring 0 and Ring 3 |
 
@@ -26,8 +26,8 @@ uses the System API, not private kernel structures.
 2. The boot path prepares the system and loads kernel and userland components.
 3. Kernel initialization establishes Ring 0 services.
 4. The mandatory boot coordinator governs the userland handoff.
-5. Init is created as a Ring 3 component.
-6. Init starts Mashel through the public system interfaces.
+5. Mufasa is created as a Ring 3 component.
+6. Mufasa starts Mashel through the public system interfaces.
 7. Mashel presents the command prompt and uses public system services.
 8. User tasks, where present, use the same System API boundary.
 
@@ -87,9 +87,9 @@ See [Memory Management](../Components/Memory-Management.md).
 
 ## Init and Mashel
 
-### Init
+### Mufasa
 
-Init is the first Ring 3 component. It confirms the handoff, prepares the user
+Mufasa is the first Ring 3 component. It confirms the handoff, prepares the user
 environment, and creates Mashel through the public system interfaces. It is not
 a general service manager.
 

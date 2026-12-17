@@ -23,8 +23,8 @@ Physical-hardware coverage remains limited.
 | Firmware | Starts the boot device | Native Theia boot path running |
 | Native boot path | Prepares the system and loads components | Kernel and system components available |
 | Kernel initialization | Establishes Ring 0 services | Boot coordinator available |
-| Boot coordinator | Mandatory handoff role documented as `initland` | Init prepared in Ring 3 |
-| Init | Prepares the user environment | Mashel started in Ring 3 |
+| Boot coordinator | Mandatory handoff role documented as `initland` | Mufasa prepared in Ring 3 |
+| Mufasa | Prepares the user environment | Mashel started in Ring 3 |
 | Mashel | Presents the interactive environment | `theia>` prompt |
 
 ## Firmware and native boot
@@ -54,15 +54,15 @@ Theia OS requires a mandatory coordinator for the kernel-to-userland handoff.
 The public architecture names this role `initland`. The coordinator is
 established by kernel initialization and is not a userland component.
 
-The coordinator prepares the handoff, creates Init as a Ring 3 component, and
+The coordinator prepares the handoff, creates Mufasa as a Ring 3 component, and
 remains responsible for the privileged side of the startup path. An unexpected
 failure of this phase is fatal.
 
-## Init in Ring 3
+## Mufasa in Ring 3
 
-Init is the first Ring 3 component. It confirms the handoff, prepares the user
+Mufasa is the first Ring 3 component. It confirms the handoff, prepares the user
 environment, creates Mashel through the public system interfaces, and reports
-readiness. The kernel never skips Init to start Mashel directly.
+readiness. The kernel never skips Mufasa to start Mashel directly.
 
 ## Mashel in Ring 3
 

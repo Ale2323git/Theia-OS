@@ -59,10 +59,6 @@ hybrid kernel.
 
 ## I
 
-**Init**
-The first Ring 3 system component. It is created during the boot handoff and
-starts Mashel through public system interfaces.
-
 **initland**
 The documented name of the mandatory boot coordinator role. It is established
 by kernel initialization and is not a userland component.
@@ -98,6 +94,10 @@ Boot-time description of usable and reserved physical memory regions.
 **Mihriban**
 Deferred component. It remains deferred while application support does not
 exist.
+
+**Mufasa**
+The first Ring 3 system component. It is created during the boot handoff and
+starts Mashel through public system interfaces.
 
 **Mutex**
 Synchronization object providing ownership-based mutual exclusion. There is no
@@ -154,13 +154,13 @@ Focused Standway components that implement distinct areas of the public
 interface. Part of the 0.19 development line; not released.
 
 **Standway**
-Application-facing API for 0.19, codename Pequita, under active development. It
+Application-facing API for 0.19, codename Pequita, pre-release preparation. It
 sits above the System API and is intended to be consumed through `<standway.h>`.
 It is not part of the released 0.18 system and is not yet released.
 
 **Standway Foundation**
 The main objective of version 0.19: the completed and validated foundation for
-Standway. Under active development; not released.
+Standway. pre-release preparation; not released.
 
 **Standway Runtime**
 The runtime environment that manages Standway state for an application and

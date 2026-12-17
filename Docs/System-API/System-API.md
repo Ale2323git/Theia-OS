@@ -77,8 +77,8 @@ Bounded port messages with send, receive, call, and reply operations. See
 ## Relationship to Standway
 
 Standway is the application-facing API that sits above the System API for native
-applications. It is not part of the released 0.18 system and is under active
-development for 0.19, codename Pequita. Applications are intended to consume it
+applications. It is not part of the released 0.18 system and is pre-release preparation
+for 0.19, codename Pequita. Applications are intended to consume it
 through `<standway.h>`. No released system represents an application as using it
 today.
 

@@ -1,12 +1,13 @@
 # Development Status
 
-The public release line records **0.18 System API Foundation** as the latest completed and publicly released version. This page describes its recorded maturity, evidence, and limits, and the current development status of **0.19 — Pequita**, which is officially under active development.
+The public release line records **0.18.1** as the latest publicly released stable version. This page describes its recorded maturity, evidence, and limits, as well as the development status of **0.19 — Pequita**, whose Standway Foundation milestone has completed its current validation process.
 
-## Latest public release — 0.18
+## Latest public release — 0.18.1
 
 | Item | Status |
 | --- | --- |
 | Version line | 0.18 |
+| Latest maintenance release | 0.18.1 |
 | Theme | System API Foundation |
 | Kernel | Theia NT Kernel, hybrid |
 | Privilege model | Ring 0 kernel, Ring 3 userland |
@@ -17,32 +18,85 @@ The public release line records **0.18 System API Foundation** as the latest com
 | Source | Private |
 | Maturity | Foundational; not production-ready |
 
+Version 0.18.1 is a maintenance release. It corrected a VirtualBox triple-fault issue and improved compatibility with VirtualBox 7.2.20 while preserving QEMU compatibility. It introduced no new system features.
+
 ## Current development line — 0.19 Pequita
 
-Version 0.19 is officially under active development with **Standway Foundation** as its main objective. It is not released and has no announced release date.
+Version 0.19 has completed its current development validation milestone. Its main objective, **Standway Foundation**, is implemented and integrated with Mufasa and Mashel.
 
-Standway is the application-facing API above the System API. Applications are intended to consume it through `<standway.h>` rather than through internal kernel interfaces or raw system-call details.
+The version is not yet publicly released. Its `0.19.0-pre.1` pre-release materials have been prepared locally, but have not been published. No release date has been announced.
 
-Completed and validated Standway components in the 0.19 development line:
+Standway is the application-facing API above the System API. Applications consume it through `<standway.h>` rather than depending directly on internal kernel interfaces or raw system-call details.
 
-- Core Foundation — complete.
-- Runtime Foundation — complete.
-- Process Foundation — complete.
-- Handle Module — complete.
-- Synchronization Module — complete.
-- IPC Module — complete.
-- IPC Cross-Task Extension — complete.
-- Time Module — complete.
-- Diagnostics Module — complete.
+The current public interface contains:
 
+- 89 public functions.
+- 11 modules.
+- 445 function-specific test cases.
+- 20 transversal test cases.
+- 465 total catalogued test cases.
+
+### Standway module status
+
+| Module | Status |
+| --- | --- |
+| Core | Implemented and validated |
+| Runtime | Implemented and host validated |
+| Memory | Implemented and validated |
+| Console | Implemented and validated |
+| Input | Implemented; validation limitations documented |
+| Process | Implemented and host validated |
+| Handle | Implemented |
+| Synchronization | Implemented |
+| IPC | Implemented and host validated |
+| Time | Implemented |
+| Diagnostics | Implemented and validated |
+| System Information | Implemented and QEMU validated |
+
+### IPC Cross-Task milestone
 
 A validated IPC cross-task milestone exercised two independent OS tasks and two communication channels, covering publication, discovery, authorized access, bidirectional communication, ownership, and cleanup.
 
-Remaining Standway modules for 0.19:
+### Mufasa and Mashel integration
 
-- System Information Module — pending.
+Mufasa and Mashel have been migrated to consume Standway directly as their application-facing interface.
 
-These pending modules are not completed and are not publicly available as part of a release. See the [0.19 development announcement](Theia-OS-0.19-Development-Announcement.md).
+Their production sources do not directly depend on the System API, kernel internals, system-call interfaces, physical-memory management, or hardware interfaces.
+
+Normal Ring 3 application termination is supported through `SwProcessExit()`.
+
+### Final validation
+
+The final audited validation matrix completed successfully:
+
+| Validation group | Result |
+| --- | ---: |
+| Production build, image layout, and artifact checks | 3/3 |
+| Host validation | 40/40 |
+| Theia / freestanding validation | 18/18 |
+| Legacy validation policy | 19/19 |
+| Production QEMU boot | 1/1 |
+| **Total** | **81/81** |
+
+The validation command exited with status `0`, with no failed steps.
+
+Production QEMU boot validation confirmed:
+
+- Kernel booted.
+- Mufasa started.
+- Mufasa normal termination was inferred from the successful boot chain and absence of an abnormal-exit marker.
+- Mashel started.
+- Mashel prompt was observed.
+- Mashel remained operational.
+
+### Validation limitations
+
+- Four Input catalog cases remain blocked by the documented `IN-K-002` divergence.
+- Four real Theia Input test cases were reported but not executed.
+- Standway C host and Theia checks identified as syntax-only are not runtime execution evidence.
+- The successful 81/81 matrix does not imply exhaustive runtime coverage of every public function or subsystem.
+
+See the [0.19 development announcement](Theia-OS-0.19-Development-Announcement.md).
 
 ## Status vocabulary
 
@@ -60,12 +114,21 @@ These pending modules are not completed and are not publicly available as part o
 
 The documented 0.18 validation includes:
 
-- production of a complete bootable image;
-- validation of the published image in the reference virtual environment;
-- confirmation that the image reaches the Theia OS Mashel banner and `theia>` prompt;
-- confirmation that the user-visible system services are available in that environment.
+- Production of a complete bootable image.
+- Validation of the published image in the reference virtual environment.
+- Confirmation that the image reaches the Theia OS Mashel banner and `theia>` prompt.
+- Confirmation that user-visible system services are available in that environment.
 
-A virtual-machine boot is not the same as physical-hardware validation. Module-level development tests are also distinct from validation of a published release image.
+The 0.19 development validation additionally includes:
+
+- An audited 81/81 validation matrix with zero failed steps.
+- Host and freestanding validation groups.
+- Production image layout and artifact checks.
+- A production QEMU boot check.
+- A real QEMU Ring 3 guest validation for System Information.
+- A production-boundary check for Mufasa and Mashel.
+
+A virtual-machine boot is not the same as physical-hardware validation. Module-level development tests are also distinct from validation of a published release image. Syntax-only checks are not runtime execution evidence.
 
 ## Subsystem status
 
@@ -83,48 +146,76 @@ A virtual-machine boot is not the same as physical-hardware validation. Module-l
 | System API | Implemented foundation | Eight areas; not a complete final API |
 | System interface | Implemented | Public concepts documented; low-level details private |
 | Diagnostics | Implemented | Kernel bounded logging and system diagnostics |
-| Init | Implemented; verified in reference environment | Ring 3 component that starts Mashel |
-| Mashel | Implemented; verified in reference environment | Banner and prompt verified; full command matrix limited |
+| Init | Historical name | Replaced by Mufasa in the 0.19 development line |
+| Mufasa | Implemented; QEMU boot validated | Ring 3 initialization component; migrated to Standway |
+| Mashel | Implemented; QEMU boot validated | Official Ring 3 console; prompt and operational state verified |
 | Text Output | Implemented; verified in reference environment | Text output through public service |
 | Physical hardware | Limited validation | Not broadly claimed |
-| Standway | Under active development | 0.19 Pequita; Core, Runtime, Process, Handle, Synchronization, IPC, IPC Cross-Task Extension, and Time complete |
-| Standway Diagnostics | Pending | 0.19 module not yet completed |
-| Standway System Information | Pending | 0.19 module not yet completed |
-| Filesystem | Planned | Theia NTFS and Theia NTRD not implemented in 0.18 |
+| Standway | Implemented; validation completed for current 0.19 milestone | 89 public functions across 11 modules |
+| Standway Core | Implemented and validated | Core module |
+| Standway Runtime | Implemented and host validated | Runtime module |
+| Standway Memory | Implemented and validated | Memory module |
+| Standway Console | Implemented and validated | Console module |
+| Standway Input | Implemented; limited validation | Four catalog cases blocked and four real Theia tests not executed |
+| Standway Process | Implemented and host validated | Process module |
+| Standway Handle | Implemented | Handle module |
+| Standway Synchronization | Implemented | Synchronization module |
+| Standway IPC | Implemented and host validated | Includes cross-task extension |
+| Standway Time | Implemented | Host and QEMU validation recorded |
+| Standway Diagnostics | Implemented and validated | Diagnostics module |
+| Standway System Information | Implemented and QEMU validated | Real IA-32 QEMU Ring 3 guest validation |
+| Filesystem | Planned | Theia NTFS and Theia NTRD not implemented |
 | Ring 1/Ring 2 availability | Deferred | Until HAL Foundation |
 | Mihriban | Deferred | No application support yet |
 | Program Foundation | Planned | Loader and Executor in 0.24 |
 
 ## What is verified
 
-- a complete 0.18 image exists as a published artifact;
-- the published image boots to Mashel in the reference virtual environment;
-- the user-visible banner, prompt, and text output are present;
-- critical failures retain safe termination regardless of presentation;
-- the Standway Time Module passed its Host validation with 20/20 tests;
-- the Standway Time Module passed its real IA-32 QEMU Ring 3 validation with 49/49 tests and zero reported failures.
+### Public 0.18 release line
+
+- A complete 0.18 image exists as a published artifact.
+- The published image boots to Mashel in the reference virtual environment.
+- The user-visible banner, prompt, and text output are present.
+- Critical failures retain safe termination regardless of presentation.
+
+### 0.19 development line
+
+- The final audited validation matrix passed 81/81 steps with zero failures.
+- Production image layout and artifact checks passed.
+- Host validation passed 40/40 steps.
+- Theia / freestanding validation passed 18/18 steps.
+- Legacy validation policy passed 19/19 steps.
+- Production QEMU boot passed 1/1 step.
+- System Information passed its real IA-32 QEMU Ring 3 guest validation.
+- Mufasa and Mashel passed the production-boundary check.
+- The production image artifact was verified byte-identical to the generated BIOS image.
+
+The 0.19 validation evidence is development evidence. It does not mean that 0.19 has been publicly released or that all functionality has exhaustive runtime coverage.
 
 ## What is not verified
 
-- broad physical-hardware compatibility;
-- every interrupt and exception path on real hardware;
-- exhaustive command-by-command Mashel interaction on the final image;
-- sustained long-duration behavior;
-- security hardening against a determined local attacker;
-- pending 0.19 modules (Diagnostics and System Information), later filesystems, HAL Foundation, Program Foundation, or Mihriban as implemented capabilities.
-
+- Broad physical-hardware compatibility.
+- Every interrupt and exception path on real hardware.
+- Exhaustive command-by-command Mashel interaction on physical hardware.
+- Sustained long-duration behavior.
+- Security hardening against a determined local attacker.
+- Exhaustive runtime execution of every Standway public function.
+- The four blocked Input catalog cases and four unexecuted real Theia Input tests.
+- Later filesystems, HAL Foundation, Program Foundation, or Mihriban as implemented capabilities.
+- 
 ## Known limitations
 
-- single-processor design;
-- BIOS boot only;
-- bounded kernel resources;
-- no persistent filesystem in 0.18;
-- no demand paging, swap, or file-backed memory;
-- no Standway in the released 0.18 system (under development for 0.19), no native application loader, package manager, installer, or SDK;
-- no general third-party driver model;
-- no POSIX, Linux, Unix, or Windows compatibility;
-- no public source or buildable source tree;
-- not production-ready.
+- Single-processor design.
+- BIOS boot only.
+- Bounded kernel resources.
+- No persistent filesystem.
+- No demand paging, swap, or file-backed memory.
+- No Standway in the released 0.18 system; Standway Foundation is implemented in the 0.19 development line.
+- No native application loader, package manager, installer, or SDK.
+- No general third-party driver model.
+- No POSIX, Linux, Unix, or Windows compatibility.
+- No public source or buildable source tree.
+- Not production-ready.
 
 ## Quality gates
 
@@ -136,11 +227,13 @@ A virtual-machine boot is not the same as physical-hardware validation. Module-l
 
 ## Documentation priorities
 
-- keep public documentation aligned with the verified 0.18 system;
-- extend hardware validation where possible;
-- preserve the public System API boundary;
-- maintain clear distinction between implemented, planned, deferred, and historical items;
-- document 0.19 development status without presenting pending modules or planned 0.20+ work as implemented.
+- Keep public documentation aligned with the latest published release, 0.18.1.
+- Document 0.19 as a validated development milestone without presenting its pre-release as published.
+- Preserve the distinction between development validation and published-image verification.
+- Extend hardware validation where possible.
+- Preserve the public System API and Standway boundaries.
+- Maintain clear distinction between implemented, planned, deferred, and historical items.
+- Document 0.20+ work without presenting planned capabilities as implemented.
 
 ## Related documentation
 

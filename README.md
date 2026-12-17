@@ -8,9 +8,9 @@
 
 **An independent operating system built from the ground up.**
 
-**Version 0.18 — System API Foundation · Latest public release · Proprietary software**
+**Version 0.18.1 — Latest public stable release · Proprietary software**
 
-**Version 0.19 — Pequita · Standway Foundation · Officially under active development**
+**Version 0.19 — Pequita · Standway Foundation · Pre-release prepared, not yet published**
 
 Theia OS is an independent operating system with its own kernel, native boot
 path, system architecture, System API, and user environment. It is not a Linux
@@ -33,16 +33,18 @@ source tree. Bootable images are distributed through
 | Aspect | Position |
 | --- | --- |
 | Kernel | Theia NT Kernel, hybrid design |
-| Boot | Native BIOS path with a mandatory boot coordinator role documented as `initland` |
+| Boot | Native BIOS path with a mandatory boot coordinator |
 | Privilege model | Ring 0 kernel, Ring 3 userland |
-| User environment | Mashel, the official Ring 3 console component |
+| User environment | Mufasa, the Ring 3 initialization component; Mashel, the official Ring 3 console |
 | System API | Eight service areas for authorized userland requests |
+| Application API | Standway, with 89 public functions across 11 modules |
 | Memory | Physical, virtual, and user memory with isolation and access validation |
 | Tasks | The system schedules Tasks, not executables |
 | Communication | Bounded message ports and synchronization objects |
 | Storage | Theia NTFS planned as the primary persistent filesystem |
-| Latest public release | 0.18 System API Foundation |
+| Latest public release | 0.18.1 |
 | Current development | 0.19 Pequita — Standway Foundation |
+| Pre-release status | 0.19.0-pre.1 prepared locally; not published |
 | Maturity | Foundational; not production-ready |
 | Source | Private; no source distribution |
 
@@ -93,27 +95,94 @@ See [Features](Docs/Introduction/Features.md) and
 
 ## Current development: 0.19 — Pequita
 
-Version 0.19 is officially under active development, with **Standway Foundation** as its main objective.
+Version 0.19 has completed its current development validation milestone. Its main objective, **Standway Foundation**, has been implemented and integrated with the primary Ring 3 applications.
 
-The following Standway foundation components are complete and validated:
+The approved Standway public interface contains:
 
-- Core
-- Runtime
-- Process
-- Handle
-- Synchronization
-- IPC
-- IPC Cross-Task extension
-- Time
-- Diagnostics
+- 89 public functions.
+- 11 specialized modules.
+- 445 function-specific test cases.
+- 20 transversal test cases.
+- 465 total catalogued test cases.
 
-Standway is the application-facing API through which applications will use operating-system services without depending on internal kernel interfaces or raw system-call details.
+### Standway modules
 
-The following module remains outstanding:
+| Component | Status |
+| --- | --- |
+| Core | Implemented and validated |
+| Runtime | Implemented and host validated |
+| Memory | Implemented and validated |
+| Console | Implemented and validated |
+| Input | Implemented; validation limitations documented |
+| Process | Implemented and host validated |
+| Handle | Implemented |
+| Synchronization | Implemented |
+| IPC | Implemented and host validated |
+| Time | Implemented |
+| Diagnostics | Implemented |
+| System Information | Implemented and QEMU validated |
 
-- System Information
+Standway is Theia OS's application-facing API. It allows applications to use operating-system services without depending directly on internal kernel interfaces or raw system-call details.
 
-Version 0.19 is not released. See the [0.19 development announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) and [Development Status](Docs/Development/Development-Status.md).
+Applications consume Standway through its public header:
+
+```c
+#include <standway.h>
+```
+
+### Mufasa and Mashel integration
+
+Mufasa and Mashel have been migrated to consume Standway as their application-facing interface.
+
+Their production sources do not directly depend on the System API, kernel internals, system-call interfaces, physical-memory management, or hardware interfaces.
+
+Normal Ring 3 application termination is supported through the public `SwProcessExit()` function.
+
+### Final validation
+
+The final audited validation matrix completed successfully:
+
+```text
+Total steps: 81
+Passed:      81
+Failed:       0
+Exit status:  0
+```
+
+| Validation group | Result |
+| --- | ---: |
+| Production build, image layout, and artifact checks | 3/3 |
+| Host validation | 40/40 |
+| Theia / freestanding validation | 18/18 |
+| Legacy validation policy | 19/19 |
+| Production QEMU boot | 1/1 |
+| **Total** | **81/81** |
+
+The production QEMU boot validation confirmed:
+
+- Kernel booted.
+- Mufasa started.
+- Mufasa terminated normally.
+- Mashel started.
+- Mashel prompt was observed.
+- Mashel remained operational.
+
+### Validation limitations
+
+The validation record retains the following limitations:
+
+- Four Input catalog cases remain blocked by the documented `IN-K-002` divergence.
+- Four real Theia Input test cases were reported but not executed.
+- Standway C host and Theia checks identified as syntax-only are not treated as runtime execution evidence.
+- Normal Mufasa termination is inferred from the successful boot sequence and the absence of an abnormal-exit marker.
+
+### Pre-release status
+
+Version `0.19.0-pre.1` has been prepared locally, including release notes, validation evidence, and documentation.
+
+It has not been published. Version 0.18.1 remains the latest publicly released stable version.
+
+See the [0.19 development announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) and [Development Status](Docs/Development/Development-Status.md).
 
 ## Architecture overview
 
@@ -122,8 +191,8 @@ Version 0.19 is not released. See the [0.19 development announcement](Docs/Devel
 2. **Kernel initialization.** The kernel establishes Ring 0 services.
 3. **Coordinated userland start.** The mandatory boot coordinator governs the
    transition to userland. The kernel does not skip Init to start Mashel.
-4. **Ring 3 userland.** Init starts, then starts Mashel. Mashel presents the
-   `theia>` prompt.
+4. **Ring 3 userland.** Mufasa starts and initializes the application environment.
+   Mashel runs as the official Ring 3 console and presents the `theia>` prompt.
 5. **System API boundary.** Userland consumes kernel services through the eight
    documented areas. Internal and privileged implementation details remain
    private.
@@ -138,9 +207,9 @@ Continue with the [Architecture Overview](Docs/Architecture/Overview.md),
 
 The System API is the authorized way for Ring 3 components to request kernel
 services. Its eight public areas are System, Diagnostics, Text Output, Memory,
-Handle, Task, Synchronization, and IPC. Standway is the separate
-application-facing API above it; it is not part of 0.18 and is under active
-development for 0.19.
+Handle, Task, Synchronization, and IPC. Standway is the application-facing API
+above it. Its Foundation is implemented and validated in the 0.19 development
+line.
 
 Low-level binary details and internal interfaces are not published. See
 [System API](Docs/System-API/System-API.md) and the
@@ -176,7 +245,7 @@ See [Build and Validation](Docs/Development/Build-and-Validation.md).
 | 0.16 | Allocator Complete & Complete Shutdown | — | Historical |
 | 0.17 | Scheduler Foundation | — | Historical |
 | 0.18 | System API Foundation & Syscalls Foundation Complete | — | Released |
-| 0.19 | Standway Foundation | Pequita | In Development |
+| 0.19 | Standway Foundation | Pequita | Pre-release prepared |
 | 0.20 | Filesystem Foundation | Gina | Planned |
 | 0.21 | Filesystem Read | Pelusa | Planned |
 | 0.22 | Filesystem Write | Loba | Planned |
@@ -216,7 +285,7 @@ For a practical overview, see
 | System interface | [System Interface](Docs/ABI/Syscall-ABI.md) | Public overview; low-level details are private |
 | Installation | [Running Theia OS](Docs/Installation/Running-Theia-OS.md) | Booting a published image |
 | Development | [Development Status](Docs/Development/Development-Status.md) | Maturity, evidence, and limits |
-| Development | [0.19 Development Announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) | Official 0.19 status and Standway progress |
+| Development | [0.19 Development Announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) | 0.19 pre-release preparation and verified Standway progress |
 | Development | [Build and Validation](Docs/Development/Build-and-Validation.md) | General statement about the internal build process |
 | Development | [Roadmap](Docs/Development/Roadmap.md) | Version order and planning principles |
 | Development | [Version History](Docs/Development/Version-History.md) | Recorded milestones |

@@ -28,9 +28,11 @@ The recorded history distinguishes three development states:
 | In Development | Work is actively progressing toward the milestone. |
 | Planned | The milestone belongs to the established roadmap but has not yet been completed. |
 
-The latest completed and publicly released milestone recorded in this history is **0.18**.
+The latest completed development milestone is **0.19 — Pequita**.
 
-Version **0.19 — Pequita** is under active development, with Standway Foundation as its principal objective.
+The latest publicly released stable version is **0.18.1**.
+
+Version 0.19 has completed its defined development and validation milestones. Its `0.19.0-pre.1` pre-release materials have been prepared locally but have not been published.
 
 Versions 0.20 and later belong to the planned development roadmap.
 
@@ -253,9 +255,11 @@ This milestone provided the scheduling foundation required for subsequent system
 
 Version 0.18 established the System API foundation and completed the documented syscall foundation.
 
-It represents the latest completed and publicly released milestone recorded in this history.
+It remains the latest completed milestone before the Standway Foundation introduced in version 0.19.
 
-The 0.18 line established a public system-service layer above the kernel foundation.
+The 0.18 release line received a maintenance update in **0.18.1**, which is the latest publicly released stable version.
+
+Version 0.18.1 focused on boot reliability and compatibility improvements. It corrected a triple-fault issue affecting VirtualBox and improved compatibility with VirtualBox 7.2.20 while preserving QEMU compatibility. It did not introduce new system functionality.
 
 Its documented scope includes the following areas:
 
@@ -292,23 +296,24 @@ The internal build and validation process is private and is intentionally exclud
 ## 0.19 — Pequita
 
 **Milestone:** Standway Foundation  
-**Status:** In Development
+**Development Status:** Completed  
+**Pre-release Status:** Prepared locally; not published
 
-Version 0.19 is officially under active development.
+Version 0.19 establishes Standway as the application-facing API of Theia OS.
 
-Its principal objective is the establishment of Standway, the application-facing API of Theia OS.
-
-Standway is designed to provide applications with a public interface without requiring them to depend directly on the underlying System API, syscall interface, kernel, or Runtime implementation details.
+Standway provides applications with a public interface without requiring them to depend directly on the underlying System API, syscall interface, kernel, or Runtime implementation details.
 
 Applications consume Standway through:
 
-`<standway.h>`
+```c
+#include <standway.h>
+```
 
 The documented architecture separates the application-facing interface from the internal system-service implementation.
 
 ### Standway Development Scope
 
-The planned Standway architecture includes:
+The Standway architecture includes:
 
 - Public Interface.
 - Standway Runtime.
@@ -318,16 +323,21 @@ The planned Standway architecture includes:
 - Application Context.
 - System API Backend.
 
-The public API is organized into modules that provide application-facing system functionality.
+The public API provides **89 functions across 11 modules**, with 15 permanent `SW_STATUS` values.
+
+The validation catalog contains 445 function-specific cases and 20 transversal cases, for a total of **465 cataloged test cases**.
 
 ### Completed Development Areas
 
-The following components and extensions have been completed and validated in the 0.19 development line:
+The 0.19 development line includes the following completed areas:
 
 | Component | Status |
 |---|---|
 | Core Foundation | Complete |
 | Runtime Foundation | Complete |
+| Memory Module | Complete |
+| Console Module | Complete |
+| Input Module | Implemented; documented limitations remain |
 | Process Module | Complete |
 | Handle Module | Complete |
 | Synchronization Module | Complete |
@@ -335,22 +345,52 @@ The following components and extensions have been completed and validated in the
 | IPC Cross-Task Extension | Complete |
 | Time Module | Complete |
 | Diagnostics Module | Complete |
+| System Information Module | Complete |
 
-The IPC Cross-Task Extension expands IPC functionality to support communication between independent operating system tasks through the application-facing Standway interface.
+The IPC Cross-Task Extension supports communication between independent operating system tasks through the application-facing Standway interface.
 
-### Pending Development Areas
+### Mufasa and Mashel Integration
 
-The following Standway modules remain pending:
+Version 0.19 migrates Mufasa and Mashel to consume Standway directly.
 
-| Module | Status |
-|---|---|
-| System Information | Pending |
+Both components use the application-facing API rather than depending directly on the underlying System API.
 
-Version 0.19 remains in development until the planned Standway Foundation milestone is completed.
+Mufasa provides the Ring 3 initialization component, while Mashel remains the official Ring 3 console environment.
 
-It is not a completed milestone or a public release, and no public release date is recorded.
+Their production boundaries preserve the separation between user applications and privileged system operations.
 
-See the [0.19 Development Announcement](Theia-OS-0.19-Development-Announcement.md) for its public development status.
+### Development Validation
+
+The final audited validation matrix completed with:
+
+- **81/81 validation groups passing**.
+- Zero failures.
+- Successful production image and layout checks.
+- Successful host and freestanding validation suites.
+- Successful production QEMU boot validation.
+- Successful verification of the Mufasa and Mashel production boot path.
+
+The validation results apply to the defined test matrix. They do not imply exhaustive testing of every possible operating condition.
+
+### Known Validation Limitations
+
+Some cataloged Input cases remain blocked by `IN-K-002`.
+
+Four real Theia Input test cases were reported but not executed because of `B-OS-TEST-APP`.
+
+The host and Theia Standway C checks are syntax-only checks, not runtime execution evidence.
+
+These limitations are preserved in the development verification documentation.
+
+### Pre-release State
+
+The `0.19.0-pre.1` pre-release materials have been prepared locally.
+
+Version 0.19 is a completed development milestone, but it is not yet a public release.
+
+No public release date has been announced.
+
+See the [0.19 Development Announcement](Theia-OS-0.19-Development-Announcement.md) and the [Development Status](Development-Status.md) for the corresponding public status information.
 
 ## Future Development Direction
 
@@ -472,9 +512,9 @@ Public release versions, publication dates, and release notes are maintained thr
 
 A development milestone recorded in this document does not automatically indicate that a corresponding public release exists.
 
-Version 0.18 is the latest completed and publicly released milestone recorded here.
+Version **0.18.1** is the latest publicly released stable version.
 
-Version 0.19 is under active development and is not yet a public release.
+Version **0.19 — Pequita** has completed its defined development and validation milestones. Its `0.19.0-pre.1` pre-release materials have been prepared locally but have not been published.
 
 The public repository contains documentation and release artifacts. It does not distribute the private source code or buildable source trees.
 

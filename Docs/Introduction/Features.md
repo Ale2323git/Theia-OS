@@ -1,24 +1,23 @@
 # Features
 
-This page describes Theia OS as of the latest released **0.18 System API
-Foundation** line and the current development line, **0.19 — Pequita**. It
-separates implemented capabilities from limited validation, work under active
-development, planned work, deferred decisions, and absent features.
+This page describes Theia OS as of the latest publicly released stable version, **0.18.1**, and the completed development milestone **0.19 — Pequita**.
 
-Status vocabulary is defined in
-[Development Status](../Development/Development-Status.md).
+It separates publicly released capabilities from capabilities implemented and validated in the 0.19 development line, limited validation, planned work, deferred decisions, and absent features.
+
+Status vocabulary is defined in [Development Status](../Development/Development-Status.md).
 
 ## Status vocabulary
 
 | Status | Meaning |
-| --- | --- |
+|---|---|
 | **Implemented** | Present in the documented system. |
-| **Verified** | Exercised in the documented validation of the published image. |
+| **Verified** | Exercised in the documented validation. |
 | **Limited validation** | Present, but validation is incomplete at the relevant level. |
-| **Under development** | Approved and actively being implemented; not released. |
+| **Completed** | The development milestone has been completed. |
+| **Pre-release prepared** | Pre-release materials have been prepared but not published. |
 | **Planned** | Approved direction; not implemented and not dated. |
 | **Deferred** | Intentionally outside the current scope. |
-| **Not implemented** | Absent from the documented 0.18 line. |
+| **Not implemented** | Absent from the documented release line. |
 | **Historical** | Kept for context; not the current name or capability. |
 
 ## Implemented kernel foundation
@@ -46,15 +45,13 @@ Status vocabulary is defined in
 
 ## Implemented userland
 
-- **Init in Ring 3.** Started by the kernel; responsible for starting Mashel.
-- **Mashel.** The official Ring 3 console component, with the `theia>` prompt.
-  It uses public system services and does not access hardware directly.
+- **Mufasa in Ring 3.** The official initialization component, responsible for starting the user environment.
+- **Mashel.** The official Ring 3 console component, with the `theia>` prompt. It consumes Standway and does not access hardware directly.
+- **Standway integration.** Mufasa and Mashel consume the application-facing API rather than depending directly on the System API.
 - **Text Output.** The public service used by Mashel to display information.
-- **Published image.** A complete 0.18 image was validated in the reference
-  virtual environment up to the Mashel prompt.
+- **Normal application termination.** Standway provides `SwProcessExit()` for normal Ring 3 application termination.
 
-> Historical note: "Theia Console" was an earlier name for the interactive
-> component. The current official name is Mashel.
+> Historical note: Init was the earlier name of the initialization component. The current official name is Mufasa. "Theia Console" was an earlier name for the interactive component. The current official name is Mashel.
 
 ## System API
 
@@ -74,9 +71,7 @@ The API has eight implemented areas:
 The public boundary is the System API. Internal and privileged interfaces are
 not userland APIs. Low-level binary details are private.
 
-Standway is the application-facing API above the System API. It is not part of
-0.18 and is under active development for 0.19 — see the
-[0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md).
+Standway is the application-facing API above the System API. It was established as the principal development objective of version 0.19 — Pequita. Applications consume it through `<standway.h>`, without directly depending on the underlying System API, syscalls, kernel, or Runtime implementation details. — see the [0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md).
 
 ## Verification position
 
@@ -84,55 +79,78 @@ The documented 0.18 validation includes:
 
 - production of a complete bootable image;
 - validation of the published image in the reference virtual environment;
-- confirmation that the image reaches the Theia OS Mashel banner and `theia>`
-  prompt;
-- confirmation that the user-visible system information and text output
-  services are available in that environment.
+- confirmation that the image reaches the Theia OS Mashel banner and `theia>` prompt;
+- confirmation that the user-visible system information and text output services are available in that environment.
 
-Physical-hardware validation remains limited. A virtual-machine boot is not the
-same as hardware validation. See
-[Development Status](../Development/Development-Status.md).
+The 0.19 development line has an additional final audited validation result:
 
-## In development — 0.19 Pequita
+- **81/81 validation groups passed**;
+- zero failures;
+- successful production image and layout checks;
+- successful host and freestanding validation suites;
+- successful production QEMU boot validation;
+- successful verification of the Mufasa and Mashel production boot path.
 
-Version 0.19 is officially under active development, with **Standway
-Foundation** as its main objective. Standway is the application-facing API above
-the System API; applications are intended to consume it through `<standway.h>`.
-It is not part of the released 0.18 system and is not yet released.
+The QEMU validation confirms the documented production boot behavior. It does not establish physical-hardware compatibility or exhaustive validation of every possible operating condition.
 
-Completed and validated Standway components in the 0.19 development line:
+Some Input catalog cases remain blocked, and four real Theia Input test cases were reported but not executed. The Standway C host and Theia checks are syntax-only rather than runtime execution evidence.
+
+Physical-hardware validation remains limited. A virtual-machine boot is not the same as hardware validation.
+
+See [Development Status](../Development/Development-Status.md).
+
+## Completed development — 0.19 Pequita
+
+Version 0.19 completed its **Standway Foundation** development milestone.
+
+Standway is the application-facing API above the System API. Applications consume it through `<standway.h>`.
+
+The public API provides **89 functions across 11 modules**, with 15 permanent `SW_STATUS` values.
+
+The validation catalog contains 445 function-specific cases and 20 transversal cases, for a total of **465 cataloged test cases**.
+
+### Completed Standway components
 
 - Core Foundation — complete.
 - Runtime Foundation — complete.
-- Process Foundation — complete.
+- Memory Module — complete.
+- Console Module — complete.
+- Input Module — implemented, with documented validation limitations.
+- Process Module — complete.
 - Handle Module — complete.
 - Synchronization Module — complete.
 - IPC Module — complete.
 - IPC Cross-Task Extension — complete.
 - Time Module — complete.
 - Diagnostics Module — complete.
+- System Information Module — complete.
 
-The validated IPC cross-task milestone exercised two independent OS tasks and
-two communication channels, covering publication, discovery, authorized access,
-bidirectional communication, ownership, and cleanup. It is an engineering
-milestone, not a claim that every Standway function or IPC scenario is complete.
+### IPC Cross-Task
 
-Remaining Standway modules, not completed:
+The IPC Cross-Task Extension supports communication between independent operating system tasks through the application-facing Standway interface.
 
-- System Information Module — pending.
+### Mufasa and Mashel integration
 
-See the
-[0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md).
+Mufasa and Mashel were migrated to consume Standway directly.
+
+Their production boundaries preserve the separation between user applications and privileged system operations. Hardware-related operations remain behind privileged system services.
+
+### Pre-release status
+
+The `0.19.0-pre.1` pre-release materials have been prepared locally but have not been published.
+
+Version 0.19 is a completed development milestone, not yet a public release. No public release date has been announced.
 
 ## Planned
 
-- **0.20 — Filesystem Foundation.** Foundation for Theia NTFS. Not implemented.
-- **0.21–0.23 — Filesystem maturation.** Planned follow-on filesystem work.
-- **0.24 — Program Foundation.** Planned Loader and Executor.
-- **Theia NTRD.** Planned temporary filesystem; not a replacement for Theia
-  NTFS.
-- **Native application ecosystem.** Planned, but dependent on application
-  support that does not yet exist.
+- **0.20 — Gina: Filesystem Foundation.** Initial VFS, Theia NTFS, and Theia NTRD foundations. Not implemented.
+- **0.21 — Pelusa: Filesystem Read.** Planned filesystem read functionality.
+- **0.22 — Loba: Filesystem Write.** Planned filesystem write functionality.
+- **0.23 — Camila: Filesystem Complete.** Planned completion of filesystem functionality.
+- **0.24 — Mufasa: Program Foundation.** Planned Program Loader and Program Executor.
+- **0.25 — Drivers Foundation.** Planned driver infrastructure.
+- **0.26 — HAL Foundation.** Planned Hardware Abstraction Layer foundation.
+- **Native application ecosystem.** Planned, dependent on the required application support.
 
 ## Deferred
 

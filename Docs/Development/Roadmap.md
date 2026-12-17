@@ -36,7 +36,7 @@ No delivery dates are published.
 | 0.16 | Allocator Complete & Complete Shutdown | — | Historical |
 | 0.17 | Scheduler Foundation | — | Historical |
 | 0.18 | Syscalls Foundation & System API Foundation | — | Latest public release |
-| 0.19 | Standway Foundation | Pequita | Under active development |
+| 0.19 | Standway Foundation | Pequita | Pre-release prepared; not published |
 | 0.20 | Filesystem Foundation | Gina | Planned |
 | 0.21 | Filesystem Read | Pelusa | Planned |
 | 0.22 | Filesystem Write | Loba | Planned |
@@ -212,14 +212,14 @@ The 0.18 line established:
 
 #### Development Notes
 
-Version 0.18 is the latest public release. Standway and the filesystem foundations described in later versions are not part of this release.
+Version 0.18.1 is the latest publicly released stable version. It is a maintenance release that corrected a VirtualBox triple-fault issue and improved compatibility with VirtualBox 7.2.20 without introducing new system features.
 
-See [Features](../Introduction/Features.md) and [Version History](Version-History.md).
+Standway and the filesystem foundations described in later versions are not part of the released 0.18 system.
 
 ### 0.19 — Standway Foundation
 
 **Codename:** Pequita  
-**Status:** Under active development
+**Status:** Pre-release prepared; not published
 
 #### Presentation
 
@@ -229,27 +229,72 @@ Applications consume Standway through `<standway.h>` without depending directly 
 
 Its objective is to establish a structured and stable application-facing foundation.
 
-#### Development Notes
+#### Implementation
 
-The following Standway foundation components are complete and validated:
+The current Standway implementation contains:
+
+- 89 public functions.
+- 11 modules.
+- 445 function-specific test cases.
+- 20 transversal test cases.
+- 465 total catalogued test cases.
+
+The following modules are implemented:
 
 - Core
 - Runtime
+- Memory
+- Console
+- Input
 - Process
 - Handle
 - Synchronization
 - IPC
-- IPC Cross-Task extension
 - Time
 - Diagnostics
-
-The following modules remain pending:
-
 - System Information
 
-The Runtime separates the public interface from the System API backend. Standway is not part of the released 0.18 system.
+#### Mufasa and Mashel integration
 
-Version 0.19 is not released. No delivery date is published.
+Mufasa and Mashel have been migrated to consume Standway directly.
+
+Their production sources do not directly depend on the System API, kernel internals, system-call interfaces, physical-memory management, or hardware interfaces.
+
+Normal Ring 3 application termination is supported through `SwProcessExit()`.
+
+#### IPC Cross-Task milestone
+
+The IPC Cross-Task extension supports communication between independent OS tasks through published and discoverable channels, with authorized access, bidirectional communication, ownership, and cleanup.
+
+#### Validation
+
+The final audited validation matrix completed successfully:
+
+| Validation group | Result |
+|---|---:|
+| Production build, image layout, and artifact checks | 3/3 |
+| Host validation | 40/40 |
+| Theia / freestanding validation | 18/18 |
+| Legacy validation policy | 19/19 |
+| Production QEMU boot | 1/1 |
+| **Total** | **81/81** |
+
+The validation process exited with status `0` and reported no failed steps.
+
+Production QEMU boot validation confirmed that the kernel booted, Mufasa started and terminated normally, Mashel started, the prompt was observed, and Mashel remained operational. Mufasa's normal termination was inferred from the successful boot chain and absence of an abnormal-exit marker.
+
+#### Validation limitations
+
+- Four Input catalog cases remain blocked by the documented `IN-K-002` divergence.
+- Four real Theia Input test cases were reported but not executed.
+- Standway C host and Theia checks identified as syntax-only are not runtime execution evidence.
+- The successful validation matrix does not imply exhaustive runtime coverage of every public function.
+
+#### Development Notes
+
+The `0.19.0-pre.1` pre-release materials have been prepared locally, including validation evidence and documentation.
+
+The pre-release has not been published. Version 0.18.1 remains the latest publicly released stable version.
 
 See the [0.19 development announcement](Theia-OS-0.19-Development-Announcement.md).
 
@@ -325,7 +370,7 @@ Its objective is to provide the basis for loading and executing native applicati
 
 #### Development Notes
 
-No implementation or development progress is claimed at this stage.
+The codename Mufasa is also used by the Ring 3 initialization component introduced in the 0.19 development line. The version codename and component name are distinct uses.
 
 ### 0.25 — Drivers Foundation
 

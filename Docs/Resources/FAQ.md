@@ -32,11 +32,11 @@ No. It uses a native BIOS boot path.
 
 The documented name of the mandatory boot coordinator role. The documented 0.18
 path established the coordinator from kernel initialization and handed off to
-Ring 3 Init. It is not a userland component.
+Ring 3 Mufasa. It is not a userland component.
 
 ### Does the kernel start Mashel directly?
 
-No. The kernel creates Init in Ring 3; Init then creates Mashel through public
+No. The kernel creates Mufasa in Ring 3; Mufasa then creates Mashel through public
 system interfaces.
 
 ### Is Mashel the same as Theia Console?

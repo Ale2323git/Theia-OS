@@ -7,7 +7,7 @@ historical name only; it is not the current component name.
 ## Role in the system
 
 The kernel does not start Mashel directly. The mandatory boot coordinator
-governs the handoff, kernel initialization creates Init in Ring 3, and Init
+governs the handoff, kernel initialization creates Mufasa in Ring 3, and Mufasa
 creates Mashel through public system interfaces.
 
 Mashel provides the user-visible text environment on top of the public System
@@ -49,7 +49,7 @@ public system queries. They are not private kernel interfaces.
 | Item | Status |
 | --- | --- |
 | Ring 3 Mashel component | Implemented |
-| Init-to-Mashel handoff | Verified in the reference virtual environment |
+| Mufasa-to-Mashel handoff | Verified in the reference virtual environment |
 | Prompt and text output | Verified in the reference virtual environment |
 | Use of public system services | Verified by documented architecture |
 | Complete command-by-command validation | Limited |

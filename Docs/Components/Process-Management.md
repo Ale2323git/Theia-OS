@@ -40,7 +40,7 @@ authorization.
 
 ## Task creation
 
-The kernel creates Init as a Ring 3 component during the boot handoff. Init then
+The kernel creates Mufasa as a Ring 3 component during the boot handoff. Mufasa then
 creates Mashel through public system interfaces.
 
 User task creation provides an isolated address space and a task lifecycle. It
@@ -66,7 +66,7 @@ offending task without granting kernel privileges.
 ## Status
 
 Implemented as part of the 0.18 foundation. The published image was validated in
-the reference virtual environment, including the Ring 3 Init-to-Mashel path.
+the reference virtual environment, including the Ring 3 Mufasa-to-Mashel path.
 Physical hardware and long-duration load behavior remain limited. See
 [Development Status](../Development/Development-Status.md).
 
