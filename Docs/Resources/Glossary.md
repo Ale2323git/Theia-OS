@@ -156,7 +156,7 @@ interface. Part of the 0.19 development line; not released.
 **Standway**
 Application-facing API for 0.19, codename Pequita, pre-release preparation. It
 sits above the System API and is intended to be consumed through `<standway.h>`.
-It is not part of the released 0.18 system and is not yet released.
+It is officially integrated in Theia OS 0.19. See [Standway documentation](../Standway/README.md).
 
 **Standway Foundation**
 The main objective of version 0.19: the completed and validated foundation for
@@ -228,3 +228,4 @@ The Ring 3 part of the system, including Init, Mashel, and user tasks.
 
 Theia OS is proprietary software. This glossary defines public terminology only
 and does not disclose private implementation details.
+

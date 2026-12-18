@@ -32,7 +32,7 @@ another operating system.
 | Kernel services | Resources, IPC, synchronization, diagnostics | [Kernel Architecture](Kernel-Architecture.md) |
 | System API | Authorized userland boundary with eight service areas | [System API](../System-API/System-API.md) |
 | System interface | Public overview; low-level details are private | [System Interface](../ABI/Syscall-ABI.md) |
-| Standway | Application-facing API above the System API; under development for 0.19 | [0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md) |
+| Standway | Official application-facing API above the System API | [Standway](../Standway/README.md) |
 | Ring 3 userland | Init and Mashel | [System Architecture](System-Architecture.md) |
 | User environment | Mashel commands and text output | [Mashel](../Components/Mashel.md) |
 
@@ -92,8 +92,7 @@ The System API has eight areas: System, Diagnostics, Text Output, Memory,
 Handle, Task, Synchronization, and IPC. Its public surface is available to
 authorized userland; the privileged implementation remains private.
 
-Standway is the application-facing API above the System API. It is not part of
-0.18 and is under active development for 0.19 Pequita. See
+Standway is the official application-facing API above the System API in Theia OS 0.19. See
 [System API](../System-API/System-API.md),
 [System Interface](../ABI/Syscall-ABI.md), and the
 [0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md).
@@ -144,3 +143,4 @@ The kernel never skips Init to start Mashel directly. See
 
 Theia OS is proprietary software. This overview describes public architecture
 only and does not disclose private implementation details.
+

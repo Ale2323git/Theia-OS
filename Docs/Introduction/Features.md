@@ -1,6 +1,6 @@
 # Features
 
-This page describes Theia OS as of the latest publicly released stable version, **0.18.1**, and the completed development milestone **0.19 — Pequita**.
+This page describes Theia OS as of the latest stable release, **0.19 - Pequita**. Theia OS 0.18.1 is the previous stable release.
 
 It separates publicly released capabilities from capabilities implemented and validated in the 0.19 development line, limited validation, planned work, deferred decisions, and absent features.
 
@@ -14,7 +14,7 @@ Status vocabulary is defined in [Development Status](../Development/Development-
 | **Verified** | Exercised in the documented validation. |
 | **Limited validation** | Present, but validation is incomplete at the relevant level. |
 | **Completed** | The development milestone has been completed. |
-| **Pre-release prepared** | Pre-release materials have been prepared but not published. |
+| **Previous stable release** | An earlier stable release that has been superseded. |
 | **Planned** | Approved direction; not implemented and not dated. |
 | **Deferred** | Intentionally outside the current scope. |
 | **Not implemented** | Absent from the documented release line. |
@@ -71,7 +71,7 @@ The API has eight implemented areas:
 The public boundary is the System API. Internal and privileged interfaces are
 not userland APIs. Low-level binary details are private.
 
-Standway is the application-facing API above the System API. It was established as the principal development objective of version 0.19 — Pequita. Applications consume it through `<standway.h>`, without directly depending on the underlying System API, syscalls, kernel, or Runtime implementation details. — see the [0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md).
+Standway is the application-facing API above the System API. It was established as the principal development objective of version 0.19 - Pequita. Applications consume it through `<standway.h>`, without directly depending on the underlying System API, syscalls, kernel, or Runtime implementation details. - see the [0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md).
 
 ## Verification position
 
@@ -99,7 +99,7 @@ Physical-hardware validation remains limited. A virtual-machine boot is not the 
 
 See [Development Status](../Development/Development-Status.md).
 
-## Completed development — 0.19 Pequita
+## Completed development - 0.19 Pequita
 
 Version 0.19 completed its **Standway Foundation** development milestone.
 
@@ -111,19 +111,19 @@ The validation catalog contains 445 function-specific cases and 20 transversal c
 
 ### Completed Standway components
 
-- Core Foundation — complete.
-- Runtime Foundation — complete.
-- Memory Module — complete.
-- Console Module — complete.
-- Input Module — implemented, with documented validation limitations.
-- Process Module — complete.
-- Handle Module — complete.
-- Synchronization Module — complete.
-- IPC Module — complete.
-- IPC Cross-Task Extension — complete.
-- Time Module — complete.
-- Diagnostics Module — complete.
-- System Information Module — complete.
+- Core Foundation - complete.
+- Runtime Foundation - complete.
+- Memory Module - complete.
+- Console Module - complete.
+- Input Module - implemented, with documented validation limitations.
+- Process Module - complete.
+- Handle Module - complete.
+- Synchronization Module - complete.
+- IPC Module - complete.
+- IPC Cross-Task Extension - complete.
+- Time Module - complete.
+- Diagnostics Module - complete.
+- System Information Module - complete.
 
 ### IPC Cross-Task
 
@@ -135,21 +135,21 @@ Mufasa and Mashel were migrated to consume Standway directly.
 
 Their production boundaries preserve the separation between user applications and privileged system operations. Hardware-related operations remain behind privileged system services.
 
-### Pre-release status
+### Release status
 
-The `0.19.0-pre.1` pre-release is publicly available as a pre-release.
+Version 0.19 - Pequita is the latest stable release.
 
 Version 0.19 is a completed development milestone, not yet a public release. No public release date has been announced.
 
 ## Planned
 
-- **0.20 — Gina: Filesystem Foundation.** Initial VFS, Theia NTFS, and Theia NTRD foundations. Not implemented.
-- **0.21 — Pelusa: Filesystem Read.** Planned filesystem read functionality.
-- **0.22 — Loba: Filesystem Write.** Planned filesystem write functionality.
-- **0.23 — Camila: Filesystem Complete.** Planned completion of filesystem functionality.
-- **0.24 — Mufasa: Program Foundation.** Planned Program Loader and Program Executor.
-- **0.25 — Drivers Foundation.** Planned driver infrastructure.
-- **0.26 — HAL Foundation.** Planned Hardware Abstraction Layer foundation.
+- **0.20 - Gina: Filesystem Foundation.** Initial VFS, Theia NTFS, and Theia NTRD foundations. Not implemented.
+- **0.21 - Pelusa: Filesystem Read.** Planned filesystem read functionality.
+- **0.22 - Loba: Filesystem Write.** Planned filesystem write functionality.
+- **0.23 - Camila: Filesystem Complete.** Planned completion of filesystem functionality.
+- **0.24 - Mufasa: Program Foundation.** Planned Program Loader and Program Executor.
+- **0.25 - Drivers Foundation.** Planned driver infrastructure.
+- **0.26 - HAL Foundation.** Planned Hardware Abstraction Layer foundation.
 - **Native application ecosystem.** Planned, dependent on the required application support.
 
 ## Deferred
@@ -182,3 +182,4 @@ Version 0.19 is a completed development milestone, not yet a public release. No 
 
 Theia OS is proprietary software. This feature list describes public
 capabilities only and does not disclose private implementation details.
+

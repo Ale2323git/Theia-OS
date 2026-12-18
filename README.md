@@ -8,9 +8,9 @@
 
 **An independent operating system built from the ground up.**
 
-**Version 0.18.1 — Latest public stable release · Proprietary software**
+**Version 0.18.1 - Latest public stable release · Proprietary software**
 
-**Version 0.19 — Pequita · Standway Foundation · Pre-release prepared, not yet published**
+**Version 0.19 - Pequita - Standway Foundation - Latest stable release**
 
 Theia OS is an independent operating system with its own kernel, native boot
 path, system architecture, System API, and user environment. It is not a Linux
@@ -37,14 +37,14 @@ source tree. Bootable images are distributed through
 | Privilege model | Ring 0 kernel, Ring 3 userland |
 | User environment | Mufasa, the Ring 3 initialization component; Mashel, the official Ring 3 console |
 | System API | Eight service areas for authorized userland requests |
-| Application API | Standway, with 89 public functions across 11 modules |
+| Application API | Standway (89 public functions, 11 modules) |
 | Memory | Physical, virtual, and user memory with isolation and access validation |
 | Tasks | The system schedules Tasks, not executables |
 | Communication | Bounded message ports and synchronization objects |
 | Storage | Theia NTFS planned as the primary persistent filesystem |
-| Latest public release | 0.18.1 |
-| Current development | 0.19 Pequita — Standway Foundation |
-| Pre-release status | 0.19.0-pre.1 publicly available as a pre-release |
+| Latest stable release | 0.19 - Pequita |
+| Previous stable release | 0.18.1 |
+| Application API | Standway (89 public functions, 11 modules) |
 | Maturity | Foundational; not production-ready |
 | Source | Private; no source distribution |
 
@@ -70,6 +70,18 @@ Theia OS is not a Windows clone, reimplementation, or compatible system.
 Read more in [What Is Theia OS?](Docs/Introduction/What-Is-Theia-OS.md) and
 [Vision](Docs/Introduction/Vision.md).
 
+## What 0.19 delivers
+
+- Standway as the official, integrated application programming interface for Theia OS.
+- A frozen public Standway contract: 89 public functions, 11 modules, and 15 permanent `SW_STATUS` values.
+- Public Standway modules: Core, Memory, Console, Input, Process, Handle, Synchronization, IPC, Time, Diagnostics, and System Information.
+- Mufasa and Mashel integrated as Standway applications.
+- Normal Ring 3 process termination through `SwProcessExit()`.
+- Final audited validation matrix: 81/81 passing steps, 0 failures.
+- Production BIOS/QEMU boot validation confirming kernel boot, Mufasa startup, Mufasa normal exit, Mashel startup, prompt, and operational state.
+
+See [Standway documentation](Docs/Standway/README.md) and the [0.19 development announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md).
+
 ## What 0.18 implemented
 
 - a native BIOS boot path with a mandatory coordinator role documented as
@@ -93,17 +105,16 @@ POSIX, Unix, Linux, or Windows compatibility.
 See [Features](Docs/Introduction/Features.md) and
 [Development Status](Docs/Development/Development-Status.md) for status details.
 
-## Current development: 0.19 — Pequita
+## Standway in Theia OS 0.19
 
-Version 0.19 has completed its current development validation milestone. Its main objective, **Standway Foundation**, has been implemented and integrated with the primary Ring 3 applications.
+Theia OS 0.19 - Pequita is the latest stable release. Standway, its main objective, is implemented, integrated, and no longer experimental.
 
 The approved Standway public interface contains:
 
 - 89 public functions.
 - 11 specialized modules.
-- 445 function-specific test cases.
-- 20 transversal test cases.
-- 465 total catalogued test cases.
+- 15 permanent `SW_STATUS` values.
+- A frozen public API contract.
 
 ### Standway modules
 
@@ -176,11 +187,11 @@ The validation record retains the following limitations:
 - Standway C host and Theia checks identified as syntax-only are not treated as runtime execution evidence.
 - Normal Mufasa termination is inferred from the successful boot sequence and the absence of an abnormal-exit marker.
 
-### Pre-release status
+### Release status
 
-Version `0.19.0-pre.1` is publicly available as a pre-release, including release notes, validation evidence, and documentation.
+Theia OS 0.19 - Pequita is the latest stable release.
 
-Version 0.18.1 remains the latest publicly released stable version.
+Theia OS 0.18.1 is the previous stable release.
 
 See the [0.19 development announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) and [Development Status](Docs/Development/Development-Status.md).
 
@@ -227,25 +238,25 @@ See [Build and Validation](Docs/Development/Build-and-Validation.md).
 
 | Version | Milestone / Objective | Codename | Status |
 |---|---|---|---|
-| 0.1 | Proof of Boot | — | Historical |
-| 0.2 | Kernel Foundation | — | Historical |
-| 0.3 | Init Foundation | — | Historical |
-| 0.4 | Console Foundation | — | Historical |
-| 0.5 | Functional Console | — | Historical |
-| 0.6 | Timer Foundation | — | Historical |
-| 0.7 | Kernel Time | — | Historical |
-| 0.8 | Memory Foundation | — | Historical |
-| 0.9 | Memory Region Manager | — | Historical |
-| 0.10 | Memory Allocator Foundation | — | Historical |
-| 0.11 | Console Input Foundation | — | Historical |
-| 0.12 | Console Input & Parsing | — | Historical |
-| 0.13 | Console Command System | — | Historical |
-| 0.14 | Console Interaction | — | Historical |
-| 0.15 | Full ASCII / Basic Closed | — | Historical |
-| 0.16 | Allocator Complete & Complete Shutdown | — | Historical |
-| 0.17 | Scheduler Foundation | — | Historical |
-| 0.18 | System API Foundation & Syscalls Foundation Complete | — | Released |
-| 0.19 | Standway Foundation | Pequita | Pre-release prepared |
+| 0.1 | Proof of Boot | - | Historical |
+| 0.2 | Kernel Foundation | - | Historical |
+| 0.3 | Init Foundation | - | Historical |
+| 0.4 | Console Foundation | - | Historical |
+| 0.5 | Functional Console | - | Historical |
+| 0.6 | Timer Foundation | - | Historical |
+| 0.7 | Kernel Time | - | Historical |
+| 0.8 | Memory Foundation | - | Historical |
+| 0.9 | Memory Region Manager | - | Historical |
+| 0.10 | Memory Allocator Foundation | - | Historical |
+| 0.11 | Console Input Foundation | - | Historical |
+| 0.12 | Console Input & Parsing | - | Historical |
+| 0.13 | Console Command System | - | Historical |
+| 0.14 | Console Interaction | - | Historical |
+| 0.15 | Full ASCII / Basic Closed | - | Historical |
+| 0.16 | Allocator Complete & Complete Shutdown | - | Historical |
+| 0.17 | Scheduler Foundation | - | Historical |
+| 0.18 | System API Foundation & Syscalls Foundation Complete | - | Released |
+| 0.19 | Standway Foundation | Pequita | Latest stable release |
 | 0.20 | Filesystem Foundation | Gina | Planned |
 | 0.21 | Filesystem Read | Pelusa | Planned |
 | 0.22 | Filesystem Write | Loba | Planned |
@@ -285,7 +296,7 @@ For a practical overview, see
 | System interface | [System Interface](Docs/ABI/Syscall-ABI.md) | Public overview; low-level details are private |
 | Installation | [Running Theia OS](Docs/Installation/Running-Theia-OS.md) | Booting a published image |
 | Development | [Development Status](Docs/Development/Development-Status.md) | Maturity, evidence, and limits |
-| Development | [0.19 Development Announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) | 0.19 pre-release preparation and verified Standway progress |
+| Development | [0.19 Development Announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) | 0.19 stable release status and verified Standway progress |
 | Development | [Build and Validation](Docs/Development/Build-and-Validation.md) | General statement about the internal build process |
 | Development | [Roadmap](Docs/Development/Roadmap.md) | Version order and planning principles |
 | Development | [Version History](Docs/Development/Version-History.md) | Recorded milestones |
@@ -313,6 +324,7 @@ structure.
 | `Docs/Architecture/` | Kernel, system, and boot architecture |
 | `Docs/Components/` | Public component documentation |
 | `Docs/System-API/` | System API areas and public boundary |
+| `Docs/Standway/` | Public Standway application API documentation |
 | `Docs/ABI/` | Public system-interface overview |
 | `Docs/Installation/` | Running published images |
 | `Docs/Development/` | Status, roadmap, version history, and build overview |
@@ -346,4 +358,10 @@ open-source license.
 
 ---
 
-**Theia OS** — an independent operating system, built from the ground up.
+**Theia OS** - an independent operating system, built from the ground up.
+
+
+
+
+
+

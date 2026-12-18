@@ -1,21 +1,21 @@
-# Theia OS 0.19 — Pequita
+# Theia OS 0.19 - Pequita
 
-## Pre-release Prepared — Not Yet Published
+## Latest Stable Release
 
-**Release status:** Theia OS **0.18.1** remains the latest publicly released stable version. Theia OS **0.19 — Pequita** has completed its current development validation milestone, and its **0.19.0-pre.1** pre-release is publicly available as a pre-release.
+**Release status:** Theia OS **0.19 - Pequita** is the latest stable release. Theia OS **0.18.1** is the previous stable release.
 
-This page records the current public development status of version 0.19. It describes verified engineering progress without disclosing private implementation details.
+This page records the public release status of version 0.19. It describes verified engineering results without disclosing private implementation details.
 
-## What this status establishes
+## What this release establishes
 
-- Version 0.18.1 remains the latest publicly released stable version.
-- Version 0.19 — Pequita has progressed beyond initial implementation and integration.
+- Version 0.18.1 is the previous stable release.
+- Version 0.19 - Pequita has progressed beyond initial implementation and integration.
 - Standway Foundation has been implemented and integrated with the primary Ring 3 applications.
 - The current approved Standway public interface contains 89 functions across 11 modules.
 - The final audited validation matrix completed successfully: 81 of 81 steps passed.
 - A production BIOS/QEMU boot validation confirmed the kernel, Mufasa, and Mashel startup sequence.
-- Version 0.19.0-pre.1 is publicly available as a pre-release.
-- No release date is promised.
+- Standway is officially integrated and no longer experimental.
+- Standway is no longer experimental.
 
 ## Standway Foundation
 
@@ -145,17 +145,15 @@ Some validation coverage remains explicitly limited:
 
 These limitations are documented and are not counted as successful executions.
 
-## Scope of This Announcement
+## Validation Scope
 
 This announcement communicates the verified development and validation status of version 0.19.
 
-The current development milestone has passed its defined validation matrix, and the `0.19.0-pre.1` pre-release is publicly available as a pre-release.
-
-However, version 0.19 is not yet publicly available. The pre-release has not been published, and no public release date has been announced.
+This page records the verified validation status of version 0.19. The validation matrix passed, and the documented boot validation confirmed the Mufasa/Mashel startup path in the tested QEMU environment.
 
 ## Availability
 
-Version **0.18.1** remains the latest publicly released stable version.
+Version **0.18.1** is the previous stable release.
 
 Complete bootable images for released versions are distributed through [GitHub Releases](https://github.com/Ale2323git/Theia-OS/releases).
 
@@ -172,3 +170,4 @@ The public repository contains documentation and release information. It does no
 ---
 
 Theia OS is proprietary software. This announcement describes public development status and verified engineering progress without disclosing private implementation details.
+

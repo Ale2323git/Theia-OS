@@ -36,7 +36,7 @@ No delivery dates are published.
 | 0.16 | Allocator Complete & Complete Shutdown | — | Historical |
 | 0.17 | Scheduler Foundation | — | Historical |
 | 0.18 | Syscalls Foundation & System API Foundation | — | Latest public release |
-| 0.19 | Standway Foundation | Pequita | Pre-release publicly available |
+| 0.19 | Standway Foundation | Pequita | Latest stable release |
 | 0.20 | Filesystem Foundation | Gina | Planned |
 | 0.21 | Filesystem Read | Pelusa | Planned |
 | 0.22 | Filesystem Write | Loba | Planned |
@@ -49,7 +49,7 @@ Starting with version 0.19, Theia OS versions are assigned official codenames. V
 
 Version 0.8 was the first version developed under Git version control.
 
-The version order is a project decision. Historical entries record milestones that have already existed; the latest public release and current development status are identified separately. Planned versions describe intended direction, not implemented capabilities.
+The version order is a project decision. Historical entries record milestones that have already existed; the latest stable release and previous stable release are identified separately. Planned versions describe intended direction, not implemented capabilities.
 
 ## Version details
 
@@ -212,14 +212,14 @@ The 0.18 line established:
 
 #### Development Notes
 
-Version 0.18.1 is the latest publicly released stable version. It is a maintenance release that corrected a VirtualBox triple-fault issue and improved compatibility with VirtualBox 7.2.20 without introducing new system features.
+Version 0.18.1 is the previous stable release. It is a maintenance release that corrected a VirtualBox triple-fault issue and improved compatibility with VirtualBox 7.2.20 without introducing new system features.
 
-Standway and the filesystem foundations described in later versions are not part of the released 0.18 system.
+Standway and the filesystem foundations described in later versions were not part of the 0.18 system.
 
 ### 0.19 — Standway Foundation
 
 **Codename:** Pequita  
-**Status:** Pre-release prepared; not published
+**Status:** Latest stable release
 
 #### Presentation
 
@@ -292,9 +292,7 @@ Production QEMU boot validation confirmed that the kernel booted, Mufasa started
 
 #### Development Notes
 
-The `0.19.0-pre.1` pre-release is publicly available as a pre-release, including release notes, validation evidence, and documentation.
-
-Version 0.18.1 remains the latest publicly released stable version.
+Version 0.19 - Pequita is the latest stable release. Version 0.18.1 remains the previous stable release.
 
 See the [0.19 development announcement](Theia-OS-0.19-Development-Announcement.md).
 
@@ -440,3 +438,4 @@ Before a planned area becomes a committed milestone, it must pass:
 ---
 
 Theia OS is proprietary software. This roadmap describes public planning position only and does not disclose private implementation details.
+
