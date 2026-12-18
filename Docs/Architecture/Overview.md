@@ -93,7 +93,7 @@ Handle, Task, Synchronization, and IPC. Its public surface is available to
 authorized userland; the privileged implementation remains private.
 
 Standway is the application-facing API above the System API. It is not part of
-0.18 and is under active development for 0.19 Pequita. See
+0.18 and is officially integrated in Theia OS 0.19 - Pequita. See
 [System API](../System-API/System-API.md),
 [System Interface](../ABI/Syscall-ABI.md), and the
 [0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md).

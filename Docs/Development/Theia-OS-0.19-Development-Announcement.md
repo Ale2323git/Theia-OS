@@ -1,21 +1,20 @@
 # Theia OS 0.19 — Pequita
 
-## Pre-release Prepared — Not Yet Published
+## Latest Stable Release
 
-**Release status:** Theia OS **0.18.1** remains the latest publicly released stable version. Theia OS **0.19 — Pequita** has completed its current development validation milestone, and its **0.19.0-pre.1** pre-release is publicly available as a pre-release.
+**Release status:** Theia OS **0.19 - Pequita** is the latest stable release. Theia OS **0.18.1** is the previous stable release.
 
-This page records the current public development status of version 0.19. It describes verified engineering progress without disclosing private implementation details.
+This page records the public status of Theia OS 0.19 - Pequita, the latest stable release. It describes verified engineering progress without disclosing private implementation details.
 
-## What this status establishes
+## What this release establishes
 
-- Version 0.18.1 remains the latest publicly released stable version.
+- Theia OS 0.18.1 is the previous stable release.
 - Version 0.19 — Pequita has progressed beyond initial implementation and integration.
-- Standway Foundation has been implemented and integrated with the primary Ring 3 applications.
+- Standway Foundation is officially integrated and Mufasa and Mashel have completed migration to Standway.
 - The current approved Standway public interface contains 89 functions across 11 modules.
 - The final audited validation matrix completed successfully: 81 of 81 steps passed.
 - A production BIOS/QEMU boot validation confirmed the kernel, Mufasa, and Mashel startup sequence.
-- Version 0.19.0-pre.1 is publicly available as a pre-release.
-- No release date is promised.
+- Version 0.19 - Pequita is the latest stable release.
 
 ## Standway Foundation
 
@@ -149,13 +148,13 @@ These limitations are documented and are not counted as successful executions.
 
 This announcement communicates the verified development and validation status of version 0.19.
 
-The current development milestone has passed its defined validation matrix, and the `0.19.0-pre.1` pre-release is publicly available as a pre-release.
+The current development milestone has passed its defined validation matrix, and 0.19 is the latest stable release.
 
-However, version 0.19 is not yet publicly available. The pre-release has not been published, and no public release date has been announced.
+However, Version 0.19 - Pequita is the latest stable release.
 
 ## Availability
 
-Version **0.18.1** remains the latest publicly released stable version.
+Version **0.18.1** is the previous stable release.
 
 Complete bootable images for released versions are distributed through [GitHub Releases](https://github.com/Ale2323git/Theia-OS/releases).
 

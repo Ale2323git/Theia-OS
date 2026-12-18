@@ -1,6 +1,6 @@
 # Features
 
-This page describes Theia OS as of the latest publicly released stable version, **0.18.1**, and the completed development milestone **0.19 — Pequita**.
+This page describes Theia OS as of the previous stable release, **0.18.1** (latest stable is 0.19 - Pequita), and the completed development milestone **0.19 — Pequita**.
 
 It separates publicly released capabilities from capabilities implemented and validated in the 0.19 development line, limited validation, planned work, deferred decisions, and absent features.
 
@@ -14,7 +14,7 @@ Status vocabulary is defined in [Development Status](../Development/Development-
 | **Verified** | Exercised in the documented validation. |
 | **Limited validation** | Present, but validation is incomplete at the relevant level. |
 | **Completed** | The development milestone has been completed. |
-| **Pre-release prepared** | Pre-release materials have been prepared but not published. |
+| **Previous stable release** | An earlier stable release that has been superseded. |
 | **Planned** | Approved direction; not implemented and not dated. |
 | **Deferred** | Intentionally outside the current scope. |
 | **Not implemented** | Absent from the documented release line. |
@@ -135,11 +135,11 @@ Mufasa and Mashel were migrated to consume Standway directly.
 
 Their production boundaries preserve the separation between user applications and privileged system operations. Hardware-related operations remain behind privileged system services.
 
-### Pre-release status
+### Release status
 
-The `0.19.0-pre.1` pre-release is publicly available as a pre-release.
+Version 0.19 - Pequita is the latest stable release.
 
-Version 0.19 is a completed development milestone, not yet a public release. No public release date has been announced.
+Version 0.19 - Pequita is the latest stable release.
 
 ## Planned
 

@@ -70,7 +70,7 @@ the public product documentation.
 ### Is Standway available?
 
 Not as a released capability. Standway is the application-facing API above the
-System API and is under active development for 0.19, codename Pequita. It is not
+System API and is officially integrated in Theia OS 0.19 - Pequita. It is not
 part of the released 0.18 system and is not yet released.
 
 ### Are low-level interface details public?
@@ -119,7 +119,7 @@ date is announced.
 
 ### What does the roadmap list after 0.18?
 
-0.19 Standway, codename Pequita, is under active development; then 0.20 Filesystem
+0.19 Standway, codename Pequita, is integrated in Theia OS 0.19; then 0.20 Filesystem
 Foundation, 0.21–0.23 filesystem maturation, and 0.24 Program Foundation with
 Loader and Executor. No dates are published.
 

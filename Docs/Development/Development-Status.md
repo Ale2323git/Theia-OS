@@ -1,30 +1,31 @@
 # Development Status
 
-The public release line records **0.18.1** as the latest publicly released stable version. This page describes its recorded maturity, evidence, and limits, as well as the development status of **0.19 — Pequita**, whose Standway Foundation milestone has completed its current validation process.
+Theia OS **0.19 - Pequita** is the latest stable release. Theia OS **0.18.1** is the previous stable release.
 
-## Latest public release — 0.18.1
+This page describes the recorded maturity, evidence, and limits of the 0.19 release, and preserves 0.18.1 as the previous stable release line.
+
+## Latest stable release - 0.19 Pequita
 
 | Item | Status |
 | --- | --- |
-| Version line | 0.18 |
-| Latest maintenance release | 0.18.1 |
-| Theme | System API Foundation |
+| Version line | 0.19 |
+| Codename | Pequita |
+| Theme | Standway Foundation |
 | Kernel | Theia NT Kernel, hybrid |
 | Privilege model | Ring 0 kernel, Ring 3 userland |
 | Boot | Native BIOS path with coordinator role documented as `initland` |
-| Userland | Ring 3 Init and Ring 3 Mashel |
+| Userland | Ring 3 Mufasa and Ring 3 Mashel |
 | System API | Eight service areas |
+| Standway | Official application-facing API, 89 public functions, 11 modules |
 | Distribution | Complete `.img` images through GitHub Releases |
 | Source | Private |
 | Maturity | Foundational; not production-ready |
 
-Version 0.18.1 is a maintenance release. It corrected a VirtualBox triple-fault issue and improved compatibility with VirtualBox 7.2.20 while preserving QEMU compatibility. It introduced no new system features.
+Version 0.19 is the latest stable release. Its main objective, **Standway Foundation**, is implemented and integrated with Mufasa and Mashel.
 
-## Current development line — 0.19 Pequita
+## Previous stable release - 0.18.1
 
-Version 0.19 has completed its current development validation milestone. Its main objective, **Standway Foundation**, is implemented and integrated with Mufasa and Mashel.
-
-The version is not yet publicly released as a stable release. Its `0.19.0-pre.1` pre-release is publicly available as a pre-release. No release date for 0.19 final has been announced.
+Version 0.18.1 is the previous stable release. It is a maintenance release on the 0.18 line that corrected a VirtualBox triple-fault issue and improved compatibility with VirtualBox 7.2.20 while preserving QEMU compatibility. It introduced no new system features.
 
 Standway is the application-facing API above the System API. Applications consume it through `<standway.h>` rather than depending directly on internal kernel interfaces or raw system-call details.
 
@@ -202,7 +203,7 @@ The 0.19 validation evidence is development evidence. It does not mean that 0.19
 - Exhaustive runtime execution of every Standway public function.
 - The four blocked Input catalog cases and four unexecuted real Theia Input tests.
 - Later filesystems, HAL Foundation, Program Foundation, or Mihriban as implemented capabilities.
-- 
+-
 ## Known limitations
 
 - Single-processor design.
@@ -228,7 +229,7 @@ The 0.19 validation evidence is development evidence. It does not mean that 0.19
 ## Documentation priorities
 
 - Keep public documentation aligned with the latest published release, 0.18.1.
-- Document 0.19 as a validated development milestone without presenting its pre-release as published.
+- Document 0.19 as the latest stable release and 0.18.1 as the previous stable release.
 - Preserve the distinction between development validation and published-image verification.
 - Extend hardware validation where possible.
 - Preserve the public System API and Standway boundaries.

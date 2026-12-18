@@ -154,13 +154,13 @@ Focused Standway components that implement distinct areas of the public
 interface. Part of the 0.19 development line; not released.
 
 **Standway**
-Application-facing API for 0.19, codename Pequita, pre-release preparation. It
+Application-facing API for 0.19, codename Pequita, latest stable release. It
 sits above the System API and is intended to be consumed through `<standway.h>`.
 It is not part of the released 0.18 system and is not yet released.
 
 **Standway Foundation**
 The main objective of version 0.19: the completed and validated foundation for
-Standway. pre-release preparation; not released.
+Standway. latest stable release; not released.
 
 **Standway Runtime**
 The runtime environment that manages Standway state for an application and

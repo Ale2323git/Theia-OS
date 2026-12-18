@@ -45,7 +45,7 @@ Support information will be updated as features are implemented and evaluated.
 
 ## 4. Known Limitations
 
-Theia OS is under active development.
+Theia OS continues to evolve.
 
 Accessibility features may be incomplete, unavailable, or subject to change.
 

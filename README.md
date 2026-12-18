@@ -10,7 +10,7 @@
 
 **Version 0.18.1 — Latest public stable release · Proprietary software**
 
-**Version 0.19 — Pequita · Standway Foundation · Pre-release prepared, not yet published**
+**Version 0.19 - Pequita - Latest stable release - Proprietary software**
 
 Theia OS is an independent operating system with its own kernel, native boot
 path, system architecture, System API, and user environment. It is not a Linux
@@ -42,9 +42,9 @@ source tree. Bootable images are distributed through
 | Tasks | The system schedules Tasks, not executables |
 | Communication | Bounded message ports and synchronization objects |
 | Storage | Theia NTFS planned as the primary persistent filesystem |
-| Latest public release | 0.18.1 |
+| Latest stable release | 0.19 - Pequita |
 | Current development | 0.19 Pequita — Standway Foundation |
-| Pre-release status | 0.19.0-pre.1 publicly available as a pre-release |
+| Application API | Standway (89 public functions, 11 modules) |
 | Maturity | Foundational; not production-ready |
 | Source | Private; no source distribution |
 
@@ -95,7 +95,7 @@ See [Features](Docs/Introduction/Features.md) and
 
 ## Current development: 0.19 — Pequita
 
-Version 0.19 has completed its current development validation milestone. Its main objective, **Standway Foundation**, has been implemented and integrated with the primary Ring 3 applications.
+Theia OS 0.19 - Pequita is the latest stable release. Its main objective, **Standway Foundation**, is implemented and integrated with Mufasa and Mashel.
 
 The approved Standway public interface contains:
 
@@ -176,11 +176,11 @@ The validation record retains the following limitations:
 - Standway C host and Theia checks identified as syntax-only are not treated as runtime execution evidence.
 - Normal Mufasa termination is inferred from the successful boot sequence and the absence of an abnormal-exit marker.
 
-### Pre-release status
+### Release status
 
-Version `0.19.0-pre.1` is publicly available as a pre-release, including release notes, validation evidence, and documentation.
+Theia OS 0.19 - Pequita is the latest stable release.
 
-Version 0.18.1 remains the latest publicly released stable version.
+Theia OS 0.18.1 is the previous stable release.
 
 See the [0.19 development announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) and [Development Status](Docs/Development/Development-Status.md).
 
@@ -245,7 +245,7 @@ See [Build and Validation](Docs/Development/Build-and-Validation.md).
 | 0.16 | Allocator Complete & Complete Shutdown | — | Historical |
 | 0.17 | Scheduler Foundation | — | Historical |
 | 0.18 | System API Foundation & Syscalls Foundation Complete | — | Released |
-| 0.19 | Standway Foundation | Pequita | Pre-release prepared |
+| 0.19 | Standway Foundation | Pequita | Latest stable release |
 | 0.20 | Filesystem Foundation | Gina | Planned |
 | 0.21 | Filesystem Read | Pelusa | Planned |
 | 0.22 | Filesystem Write | Loba | Planned |
@@ -285,7 +285,7 @@ For a practical overview, see
 | System interface | [System Interface](Docs/ABI/Syscall-ABI.md) | Public overview; low-level details are private |
 | Installation | [Running Theia OS](Docs/Installation/Running-Theia-OS.md) | Booting a published image |
 | Development | [Development Status](Docs/Development/Development-Status.md) | Maturity, evidence, and limits |
-| Development | [0.19 Development Announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) | 0.19 pre-release preparation and verified Standway progress |
+| Development | [0.19 Development Announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) | 0.19 stable release status and verified Standway progress |
 | Development | [Build and Validation](Docs/Development/Build-and-Validation.md) | General statement about the internal build process |
 | Development | [Roadmap](Docs/Development/Roadmap.md) | Version order and planning principles |
 | Development | [Version History](Docs/Development/Version-History.md) | Recorded milestones |

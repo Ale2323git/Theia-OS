@@ -68,7 +68,7 @@ actually reached.
 
 The fixed roadmap order is:
 
-1. **0.18 — System API Foundation.** Latest public release.
+1. **0.18 — System API Foundation.** Previous stable release.
 2. **0.19 — Standway, codename Pequita.** Application-facing API under active
    development; not released.
 3. **0.20 — Filesystem Foundation.** Planned persistent filesystem foundation.

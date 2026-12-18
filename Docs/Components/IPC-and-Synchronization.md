@@ -14,7 +14,7 @@ polling.
 Access is based on ownership and explicit authorization. In the released 0.18
 system there is no global userland namespace for these channels. The 0.19
 Standway development line adds named channel publication and discovery for
-authorized tasks; it is under active development and is not part of 0.18.
+authorized tasks; it is integrated in Theia OS 0.19 as part of the Standway IPC module.
 
 ## Synchronization objects
 

@@ -30,9 +30,9 @@ The recorded history distinguishes three development states:
 
 The latest completed development milestone is **0.19 — Pequita**.
 
-The latest publicly released stable version is **0.18.1**.
+The latest stable release is **0.19 - Pequita**. Theia OS 0.18.1 is the previous stable release.
 
-Version 0.19 has completed its defined development and validation milestones. Its `0.19.0-pre.1` pre-release is publicly available as a pre-release.
+Version 0.19 - Pequita is the latest stable release. Version 0.19 - Pequita is the latest stable release.
 
 Versions 0.20 and later belong to the planned development roadmap.
 
@@ -257,7 +257,7 @@ Version 0.18 established the System API foundation and completed the documented 
 
 It remains the latest completed milestone before the Standway Foundation introduced in version 0.19.
 
-The 0.18 release line received a maintenance update in **0.18.1**, which is the latest publicly released stable version.
+The 0.18 release line received a maintenance update in **0.18.1**, which is the previous stable release.
 
 Version 0.18.1 focused on boot reliability and compatibility improvements. It corrected a triple-fault issue affecting VirtualBox and improved compatibility with VirtualBox 7.2.20 while preserving QEMU compatibility. It did not introduce new system functionality.
 
@@ -295,9 +295,9 @@ The internal build and validation process is private and is intentionally exclud
 
 ## 0.19 — Pequita
 
-**Milestone:** Standway Foundation  
-**Development Status:** Completed  
-**Pre-release Status:** Prepared locally; not published
+**Milestone:** Standway Foundation
+**Development Status:** Completed
+**Status:** Latest stable release
 
 Version 0.19 establishes Standway as the application-facing API of Theia OS.
 
@@ -382,13 +382,13 @@ The host and Theia Standway C checks are syntax-only checks, not runtime executi
 
 These limitations are preserved in the development verification documentation.
 
-### Pre-release State
+### Release status
 
-The `0.19.0-pre.1` pre-release is publicly available as a pre-release.
+Version 0.19 - Pequita is the latest stable release.
 
-Version 0.19 is a completed development milestone, but it is not yet a public release.
+Version 0.19 is a completed development milestone, but it is now the latest stable release.
 
-No public release date has been announced.
+
 
 See the [0.19 Development Announcement](Theia-OS-0.19-Development-Announcement.md) and the [Development Status](Development-Status.md) for the corresponding public status information.
 
@@ -512,9 +512,9 @@ Public release versions, publication dates, and release notes are maintained thr
 
 A development milestone recorded in this document does not automatically indicate that a corresponding public release exists.
 
-Version **0.18.1** is the latest publicly released stable version.
+Version **0.18.1** is the previous stable release.
 
-Version **0.19 — Pequita** has completed its defined development and validation milestones. Its `0.19.0-pre.1` pre-release is publicly available as a pre-release.
+Version **0.19 — Pequita** has completed its defined development and validation milestones. Version 0.19 - Pequita is the latest stable release.
 
 The public repository contains documentation and release artifacts. It does not distribute the private source code or buildable source trees.
 
