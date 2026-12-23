@@ -151,21 +151,17 @@ Counting synchronization object.
 
 **Specialized modules**
 Focused Standway components that implement distinct areas of the public
-interface. Part of the 0.19 development line; not released.
+interface. Part of Theia OS 0.19 — Pequita.
 
 **Standway**
-Application-facing API for 0.19, codename Pequita, latest stable release. It
-sits above the System API and is intended to be consumed through `<standway.h>`.
-It is not part of the released 0.18 system and is not yet released.
+Application-facing API established in Theia OS 0.19 — Pequita, the latest stable release. It sits above the System API and is consumed through `<standway.h>`.
 
 **Standway Foundation**
-The main objective of version 0.19: the completed and validated foundation for
-Standway. latest stable release; not released.
+The main objective of Theia OS 0.19 — Pequita: the completed and validated foundation for Standway.
 
 **Standway Runtime**
 The runtime environment that manages Standway state for an application and
-connects the public interface to the underlying services. Part of the 0.19
-development line; not released.
+connects the public interface to the underlying services. Part of Theia OS 0.19 — Pequita.
 
 **System API**
 Authorized userland interface to kernel services. It has eight areas: System,
@@ -173,7 +169,7 @@ Diagnostics, Text Output, Memory, Handle, Task, Synchronization, and IPC.
 
 **System API Backend**
 The layer through which Standway reaches the authorized System API of the
-operating system. Part of the 0.19 development line; not released.
+operating system. Part of Theia OS 0.19 — Pequita.
 
 **System image**
 Separately loaded system component such as Init or Mashel.
@@ -193,12 +189,10 @@ Theia OS's native hybrid kernel. The name does not imply Windows NT
 compatibility.
 
 **Theia NTRD**
-Planned temporary filesystem. It is not a replacement for Theia NTFS and is not
-implemented in 0.18.
+Planned temporary filesystem for RAM-based temporary storage. It is part of Gina's Archive Foundation stage and is not a replacement for Theia NTFS. Not implemented in 0.18 or 0.19.
 
 **Theia NTFS**
-Planned primary persistent filesystem for Theia OS. It is not implemented in
-0.18.
+Planned primary persistent filesystem for Theia OS. It is part of Gina's Archive Foundation stage. Not implemented in 0.18 or 0.19.
 
 **Text Output**
 System API area providing controlled text output. Mashel uses it instead of
@@ -222,7 +216,7 @@ The Ring 3 part of the system, including Init, Mashel, and user tasks.
 - [System Interface](../ABI/Syscall-ABI.md)
 - [Mashel](../Components/Mashel.md)
 - [Development Status](../Development/Development-Status.md)
-- [0.19 Development Announcement](../Development/Theia-OS-0.19-Development-Announcement.md)
+- [0.20 Development Announcement](../Development/Theia-OS-0.20-Gina-Development-Announcement.md)
 
 ---
 

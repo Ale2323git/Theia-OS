@@ -22,8 +22,8 @@ platform.
 | Memory | Isolated user memory, permissions, and validated access |
 | Task model | The system schedules Tasks, not executables |
 | Filesystem | Theia NTFS planned for persistent storage; Theia NTRD planned for temporary files |
-| Previous stable release | 0.18 System API Foundation |
-| Current development | 0.19 Pequita — Standway Foundation |
+| Latest stable release | 0.19 — Pequita (Standway Foundation) |
+| Current development | 0.20 — Gina (VFS Foundation) |
 | Source | Private; no source tree is published |
 
 ## The kernel
@@ -68,8 +68,7 @@ The System API is the authorized userland boundary. Internal and privileged
 interfaces are not public APIs. Low-level binary details are private and are not
 published as part of the product documentation.
 
-Standway is the application-facing API above the System API. It is not part of
-0.18 and is officially integrated in Theia OS 0.19 - Pequita.
+Standway is the application-facing API above the System API. It was established in Theia OS 0.19 — Pequita.
 
 ## What Theia OS is not
 
@@ -92,11 +91,7 @@ The documented 0.18 record includes:
 - the eight System API areas;
 - a published image verified in the reference virtual environment.
 
-Standway is integrated in Theia OS 0.19 for 0.19 and is not part of the documented
-0.18 capabilities. Theia NTFS, Theia NTRD, Program Foundation, a native
-application ecosystem, a graphical desktop, Ring 1/Ring 2 availability, Mihriban,
-and HAL Foundation are planned or deferred, not part of the documented 0.18
-capabilities.
+Theia OS 0.20 — Gina is in active development. Its current focus is VFS Foundation; Archive Foundation (Theia NTFS and Theia NTRD) is the second Gina stage. Program Foundation, a native application ecosystem, a graphical desktop, Ring 1/Ring 2 availability, Mihriban, and HAL Foundation remain planned or deferred.
 
 See [Features](Features.md) and
 [Development Status](../Development/Development-Status.md) for the full status

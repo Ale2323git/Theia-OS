@@ -60,8 +60,7 @@ Low-level binary details are not published. Standway is the application-facing
 API above the System API. It is not part of the 0.18 system and is under active
 development for 0.19 Pequita.
 
-See [System Interface](../ABI/Syscall-ABI.md) and the
-[0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md).
+See [System Interface](../ABI/Syscall-ABI.md) and [System API](../System-API/System-API.md).
 
 ## Resources and handles
 
@@ -134,7 +133,7 @@ the published public interface.
 - bounded kernel resources;
 - no persistent filesystem in 0.18;
 - no general third-party driver model;
-- no Standway in 0.18 (under development for 0.19), native application loader,
+- no Standway in 0.18 (Standway is part of the 0.19 stable release), native application loader,
   or desktop;
 - limited physical-hardware validation.
 

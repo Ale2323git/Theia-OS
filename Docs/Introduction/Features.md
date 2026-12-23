@@ -1,8 +1,8 @@
 # Features
 
-This page describes Theia OS as of the previous stable release, **0.18.1** (latest stable is 0.19 - Pequita), and the completed development milestone **0.19 — Pequita**.
+This page describes Theia OS as of the latest stable release, **0.19 — Pequita** (0.18.1 is the previous stable release), and the current development version, **0.20 — Gina**.
 
-It separates publicly released capabilities from capabilities implemented and validated in the 0.19 development line, limited validation, planned work, deferred decisions, and absent features.
+It separates publicly released capabilities, current development status, planned work, deferred decisions, and absent features.
 
 Status vocabulary is defined in [Development Status](../Development/Development-Status.md).
 
@@ -14,6 +14,7 @@ Status vocabulary is defined in [Development Status](../Development/Development-
 | **Verified** | Exercised in the documented validation. |
 | **Limited validation** | Present, but validation is incomplete at the relevant level. |
 | **Completed** | The development milestone has been completed. |
+| **In development** | Active development is underway; not announced as available. |
 | **Previous stable release** | An earlier stable release that has been superseded. |
 | **Planned** | Approved direction; not implemented and not dated. |
 | **Deferred** | Intentionally outside the current scope. |
@@ -71,7 +72,7 @@ The API has eight implemented areas:
 The public boundary is the System API. Internal and privileged interfaces are
 not userland APIs. Low-level binary details are private.
 
-Standway is the application-facing API above the System API. It was established as the principal development objective of version 0.19 — Pequita. Applications consume it through `<standway.h>`, without directly depending on the underlying System API, syscalls, kernel, or Runtime implementation details. — see the [0.19 development announcement](../Development/Theia-OS-0.19-Development-Announcement.md).
+Standway is the application-facing API above the System API. It was established in version 0.19 — Pequita. Applications consume it through `<standway.h>`, without directly depending on the underlying System API, syscalls, kernel, or Runtime implementation details.
 
 ## Verification position
 
@@ -82,7 +83,7 @@ The documented 0.18 validation includes:
 - confirmation that the image reaches the Theia OS Mashel banner and `theia>` prompt;
 - confirmation that the user-visible system information and text output services are available in that environment.
 
-The 0.19 development line has an additional final audited validation result:
+The 0.19 stable release has the following final audited validation result:
 
 - **81/81 validation groups passed**;
 - zero failures;
@@ -175,7 +176,7 @@ Version 0.19 - Pequita is the latest stable release.
 - [Development Status](../Development/Development-Status.md)
 - [Roadmap](../Development/Roadmap.md)
 - [System API](../System-API/System-API.md)
-- [0.19 Development Announcement](../Development/Theia-OS-0.19-Development-Announcement.md)
+- [0.20 Development Announcement](../Development/Theia-OS-0.20-Gina-Development-Announcement.md)
 - [Build and Validation](../Development/Build-and-Validation.md)
 
 ---

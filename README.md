@@ -42,8 +42,8 @@ source tree. Bootable images are distributed through
 | Tasks | The system schedules Tasks, not executables |
 | Communication | Bounded message ports and synchronization objects |
 | Storage | Theia NTFS planned as the primary persistent filesystem |
-| Latest stable release | 0.19 - Pequita |
-| Current development | 0.19 Pequita — Standway Foundation |
+| Latest stable release | 0.19 — Pequita |
+| Current development | 0.20 — Gina (VFS Foundation) |
 | Application API | Standway (89 public functions, 11 modules) |
 | Maturity | Foundational; not production-ready |
 | Source | Private; no source distribution |
@@ -93,96 +93,18 @@ POSIX, Unix, Linux, or Windows compatibility.
 See [Features](Docs/Introduction/Features.md) and
 [Development Status](Docs/Development/Development-Status.md) for status details.
 
-## Current development: 0.19 — Pequita
+## Current development: 0.20 — Gina
 
-Theia OS 0.19 - Pequita is the latest stable release. Its main objective, **Standway Foundation**, is implemented and integrated with Mufasa and Mashel.
+Theia OS 0.20 — Gina is the current development version. Theia OS 0.19 — Pequita is the latest stable release.
 
-The approved Standway public interface contains:
+Gina is organized into two public development stages:
 
-- 89 public functions.
-- 11 specialized modules.
-- 445 function-specific test cases.
-- 20 transversal test cases.
-- 465 total catalogued test cases.
+- **Stage 1 — VFS Foundation.** Fundamental infrastructure for the Theia OS Virtual File System. Its objective is to establish the common architecture that will allow Theia OS to manage paths, mounts, objects, and filesystem providers.
+- **Stage 2 — Archive Foundation.** Implementation of Theia OS's own filesystem systems: **Theia NTFS** for persistent storage and **Theia NTRD** for temporary storage in RAM. Archive Foundation will build these systems on the infrastructure provided by VFS Foundation.
 
-### Standway modules
+Current development is focused on **VFS Foundation**. The stages of Gina will be announced as available after their respective implementation, audit, and validation processes are completed. No public release date is confirmed.
 
-| Component | Status |
-| --- | --- |
-| Core | Implemented and validated |
-| Runtime | Implemented and host validated |
-| Memory | Implemented and validated |
-| Console | Implemented and validated |
-| Input | Implemented; validation limitations documented |
-| Process | Implemented and host validated |
-| Handle | Implemented |
-| Synchronization | Implemented |
-| IPC | Implemented and host validated |
-| Time | Implemented |
-| Diagnostics | Implemented |
-| System Information | Implemented and QEMU validated |
-
-Standway is Theia OS's application-facing API. It allows applications to use operating-system services without depending directly on internal kernel interfaces or raw system-call details.
-
-Applications consume Standway through its public header:
-
-```c
-#include <standway.h>
-```
-
-### Mufasa and Mashel integration
-
-Mufasa and Mashel have been migrated to consume Standway as their application-facing interface.
-
-Their production sources do not directly depend on the System API, kernel internals, system-call interfaces, physical-memory management, or hardware interfaces.
-
-Normal Ring 3 application termination is supported through the public `SwProcessExit()` function.
-
-### Final validation
-
-The final audited validation matrix completed successfully:
-
-```text
-Total steps: 81
-Passed:      81
-Failed:       0
-Exit status:  0
-```
-
-| Validation group | Result |
-| --- | ---: |
-| Production build, image layout, and artifact checks | 3/3 |
-| Host validation | 40/40 |
-| Theia / freestanding validation | 18/18 |
-| Legacy validation policy | 19/19 |
-| Production QEMU boot | 1/1 |
-| **Total** | **81/81** |
-
-The production QEMU boot validation confirmed:
-
-- Kernel booted.
-- Mufasa started.
-- Mufasa terminated normally.
-- Mashel started.
-- Mashel prompt was observed.
-- Mashel remained operational.
-
-### Validation limitations
-
-The validation record retains the following limitations:
-
-- Four Input catalog cases remain blocked by the documented `IN-K-002` divergence.
-- Four real Theia Input test cases were reported but not executed.
-- Standway C host and Theia checks identified as syntax-only are not treated as runtime execution evidence.
-- Normal Mufasa termination is inferred from the successful boot sequence and the absence of an abnormal-exit marker.
-
-### Release status
-
-Theia OS 0.19 - Pequita is the latest stable release.
-
-Theia OS 0.18.1 is the previous stable release.
-
-See the [0.19 development announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) and [Development Status](Docs/Development/Development-Status.md).
+See the [0.20 development announcement](Docs/Development/Theia-OS-0.20-Gina-Development-Announcement.md) and [Development Status](Docs/Development/Development-Status.md).
 
 ## Architecture overview
 
@@ -208,8 +130,7 @@ Continue with the [Architecture Overview](Docs/Architecture/Overview.md),
 The System API is the authorized way for Ring 3 components to request kernel
 services. Its eight public areas are System, Diagnostics, Text Output, Memory,
 Handle, Task, Synchronization, and IPC. Standway is the application-facing API
-above it. Its Foundation is implemented and validated in the 0.19 development
-line.
+above it. Standway was established in Theia OS 0.19 — Pequita.
 
 Low-level binary details and internal interfaces are not published. See
 [System API](Docs/System-API/System-API.md) and the
@@ -246,7 +167,7 @@ See [Build and Validation](Docs/Development/Build-and-Validation.md).
 | 0.17 | Scheduler Foundation | — | Historical |
 | 0.18 | System API Foundation & Syscalls Foundation Complete | — | Released |
 | 0.19 | Standway Foundation | Pequita | Latest stable release |
-| 0.20 | Filesystem Foundation | Gina | Planned |
+| 0.20 | VFS Foundation / Archive Foundation | Gina | In development |
 | 0.21 | Filesystem Read | Pelusa | Planned |
 | 0.22 | Filesystem Write | Loba | Planned |
 | 0.23 | Filesystem Complete | Camila | Planned |
@@ -285,7 +206,7 @@ For a practical overview, see
 | System interface | [System Interface](Docs/ABI/Syscall-ABI.md) | Public overview; low-level details are private |
 | Installation | [Running Theia OS](Docs/Installation/Running-Theia-OS.md) | Booting a published image |
 | Development | [Development Status](Docs/Development/Development-Status.md) | Maturity, evidence, and limits |
-| Development | [0.19 Development Announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) | 0.19 stable release status and verified Standway progress |
+| Development | [0.20 Development Announcement](Docs/Development/Theia-OS-0.20-Gina-Development-Announcement.md) | Current Gina development status and public stages |
 | Development | [Build and Validation](Docs/Development/Build-and-Validation.md) | General statement about the internal build process |
 | Development | [Roadmap](Docs/Development/Roadmap.md) | Version order and planning principles |
 | Development | [Version History](Docs/Development/Version-History.md) | Recorded milestones |
@@ -347,3 +268,4 @@ open-source license.
 ---
 
 **Theia OS** — an independent operating system, built from the ground up.
+

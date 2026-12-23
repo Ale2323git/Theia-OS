@@ -1,10 +1,33 @@
 # Development Status
 
-Theia OS **0.19 - Pequita** is the latest stable release. Theia OS **0.18.1** is the previous stable release.
+Theia OS **0.20 — Gina** is the current development version. Theia OS **0.19 — Pequita** is the latest stable release. Theia OS **0.18.1** is the previous stable release.
 
-This page describes the recorded maturity, evidence, and limits of the 0.19 release, and preserves 0.18.1 as the previous stable release line.
+This page describes the recorded maturity and evidence of the latest stable release, the public status of the current Gina development line, and the limits of both.
 
-## Latest stable release - 0.19 Pequita
+## Current development — 0.20 Gina
+
+| Item | Status |
+| --- | --- |
+| Version line | 0.20 |
+| Codename | Gina |
+| Public stages | Stage 1 — VFS Foundation; Stage 2 — Archive Foundation |
+| Current focus | Stage 1 — VFS Foundation |
+| Stage 2 scope | Theia NTFS (persistent storage) and Theia NTRD (temporary RAM storage) |
+| Availability rule | A stage is announced as available only after its implementation, audit, and validation work is completed |
+| Public release date | Not confirmed |
+| Distribution | No public 0.20 release image |
+
+Theia OS 0.20 — Gina is in active development. Gina has exactly two public development stages: **VFS Foundation** and **Archive Foundation**.
+
+Current development is focused on **VFS Foundation**, the common infrastructure for the Theia OS Virtual File System. Its objective is to establish the common architecture that will allow Theia OS to manage paths, mounts, objects, and filesystem providers.
+
+**Archive Foundation** is the second stage. It will implement Theia OS's own filesystem systems: **Theia NTFS** for persistent storage and **Theia NTRD** for temporary storage in RAM. Archive Foundation will build these systems on the infrastructure provided by VFS Foundation.
+
+Theia NTFS and Theia NTRD are planned to coexist as complementary storage systems. Theia NTRD is not a replacement for Theia NTFS.
+
+No public 0.20 release image is available. No stage of Gina is declared available until its implementation, audit, and validation work has been completed.
+
+## Latest stable release — 0.19 Pequita
 
 | Item | Status |
 | --- | --- |
@@ -21,7 +44,7 @@ This page describes the recorded maturity, evidence, and limits of the 0.19 rele
 | Source | Private |
 | Maturity | Foundational; not production-ready |
 
-Version 0.19 is the latest stable release. Its main objective, **Standway Foundation**, is implemented and integrated with Mufasa and Mashel.
+Version 0.19 — Pequita is the latest stable release. Its main objective, **Standway Foundation**, is implemented and integrated with Mufasa and Mashel.
 
 ## Previous stable release - 0.18.1
 
@@ -97,7 +120,7 @@ Production QEMU boot validation confirmed:
 - Standway C host and Theia checks identified as syntax-only are not runtime execution evidence.
 - The successful 81/81 matrix does not imply exhaustive runtime coverage of every public function or subsystem.
 
-See the [0.19 development announcement](Theia-OS-0.19-Development-Announcement.md).
+See the [0.20 development announcement](Theia-OS-0.20-Gina-Development-Announcement.md) for the current Gina development status.
 
 ## Status vocabulary
 
@@ -120,7 +143,7 @@ The documented 0.18 validation includes:
 - Confirmation that the image reaches the Theia OS Mashel banner and `theia>` prompt.
 - Confirmation that user-visible system services are available in that environment.
 
-The 0.19 development validation additionally includes:
+The 0.19 release validation additionally includes:
 
 - An audited 81/81 validation matrix with zero failed steps.
 - Host and freestanding validation groups.
@@ -147,7 +170,7 @@ A virtual-machine boot is not the same as physical-hardware validation. Module-l
 | System API | Implemented foundation | Eight areas; not a complete final API |
 | System interface | Implemented | Public concepts documented; low-level details private |
 | Diagnostics | Implemented | Kernel bounded logging and system diagnostics |
-| Init | Historical name | Replaced by Mufasa in the 0.19 development line |
+| Init | Historical name | Replaced by Mufasa in the 0.19 release line |
 | Mufasa | Implemented; QEMU boot validated | Ring 3 initialization component; migrated to Standway |
 | Mashel | Implemented; QEMU boot validated | Official Ring 3 console; prompt and operational state verified |
 | Text Output | Implemented; verified in reference environment | Text output through public service |
@@ -179,7 +202,7 @@ A virtual-machine boot is not the same as physical-hardware validation. Module-l
 - The user-visible banner, prompt, and text output are present.
 - Critical failures retain safe termination regardless of presentation.
 
-### 0.19 development line
+### 0.19 stable release evidence
 
 - The final audited validation matrix passed 81/81 steps with zero failures.
 - Production image layout and artifact checks passed.
@@ -191,7 +214,7 @@ A virtual-machine boot is not the same as physical-hardware validation. Module-l
 - Mufasa and Mashel passed the production-boundary check.
 - The production image artifact was verified byte-identical to the generated BIOS image.
 
-The 0.19 validation evidence is development evidence. It does not mean that 0.19 has been publicly released or that all functionality has exhaustive runtime coverage.
+The 0.19 validation evidence is release-evidence context for the documented 0.19 stable release. It does not imply exhaustive runtime coverage of every public function or subsystem.
 
 ## What is not verified
 
@@ -211,7 +234,7 @@ The 0.19 validation evidence is development evidence. It does not mean that 0.19
 - Bounded kernel resources.
 - No persistent filesystem.
 - No demand paging, swap, or file-backed memory.
-- No Standway in the released 0.18 system; Standway Foundation is implemented in the 0.19 development line.
+- No Standway in the released 0.18 system; Standway Foundation is part of the 0.19 stable release.
 - No native application loader, package manager, installer, or SDK.
 - No general third-party driver model.
 - No POSIX, Linux, Unix, or Windows compatibility.
@@ -229,12 +252,12 @@ The 0.19 validation evidence is development evidence. It does not mean that 0.19
 ## Documentation priorities
 
 - Keep public documentation aligned with the latest published release, 0.18.1.
-- Document 0.19 as the latest stable release and 0.18.1 as the previous stable release.
+- Document 0.20 as the current development version and 0.19 as the latest stable release.
 - Preserve the distinction between development validation and published-image verification.
 - Extend hardware validation where possible.
 - Preserve the public System API and Standway boundaries.
 - Maintain clear distinction between implemented, planned, deferred, and historical items.
-- Document 0.20+ work without presenting planned capabilities as implemented.
+- Document Gina stages without presenting unavailable stages or storage capabilities as implemented.
 
 ## Related documentation
 
@@ -242,7 +265,7 @@ The 0.19 validation evidence is development evidence. It does not mean that 0.19
 - [Build and Validation](Build-and-Validation.md)
 - [Roadmap](Roadmap.md)
 - [Version History](Version-History.md)
-- [0.19 Development Announcement](Theia-OS-0.19-Development-Announcement.md)
+- [0.20 Development Announcement](Theia-OS-0.20-Gina-Development-Announcement.md)
 - [Architecture Overview](../Architecture/Overview.md)
 
 ---

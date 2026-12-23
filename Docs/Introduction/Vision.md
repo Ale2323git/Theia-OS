@@ -71,12 +71,11 @@ The fixed roadmap order is:
 1. **0.18 — System API Foundation.** Previous stable release.
 2. **0.19 — Standway, codename Pequita.** Application-facing API under active
    development; not released.
-3. **0.20 — Filesystem Foundation.** Planned persistent filesystem foundation.
+3. **0.20 — Gina.** Current development version with two public stages: VFS Foundation and Archive Foundation (Theia NTFS and Theia NTRD).
 4. **0.21–0.23 — Filesystem maturation.** Planned follow-on work.
 5. **0.24 — Program Foundation.** Planned Loader and Executor.
 
-No delivery dates are published, and future plans are not presented as current
-features. See the [Roadmap](../Development/Roadmap.md).
+No delivery dates are published, and future plans or in-development stages are not presented as available features. See the [Roadmap](../Development/Roadmap.md).
 
 ## Deferred decisions
 

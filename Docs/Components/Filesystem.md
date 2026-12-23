@@ -14,7 +14,9 @@ This document distinguishes the verified capabilities of the 0.18 release from t
 
 ## Planned Architecture
 
-The filesystem architecture is planned to introduce three fundamental components:
+Theia OS 0.20 — Gina is the current development version. Gina defines two public stages for filesystem architecture: **VFS Foundation** and **Archive Foundation**.
+
+The planned architecture introduces three fundamental components:
 
 - **Virtual Filesystem (VFS):** The filesystem abstraction layer responsible for providing a common interface between the operating system and its filesystem implementations.
 - **Theia NTFS:** The intended primary persistent filesystem for Theia OS.
@@ -26,13 +28,14 @@ These components have different responsibilities and are designed to coexist.
 
 | Component | Role | Status |
 | --- | --- | --- |
-| Virtual Filesystem (VFS) | Common filesystem abstraction layer | Planned |
-| Theia NTFS | Primary persistent filesystem | Planned |
-| Theia NTRD | Temporary filesystem for transient files | Planned |
-| Filesystem Foundation | Establishes the VFS and initial filesystem foundations | Planned |
-| Filesystem Read | Introduces filesystem read capabilities | Planned |
-| Filesystem Write | Introduces filesystem write capabilities | Planned |
-| Filesystem Complete | Completes the planned filesystem foundation and functionality | Planned |
+| Virtual Filesystem (VFS) | Common filesystem abstraction layer | In development (Gina, VFS Foundation) |
+| Theia NTFS | Primary persistent filesystem | Planned (Gina, Archive Foundation) |
+| Theia NTRD | Temporary filesystem for transient files | Planned (Gina, Archive Foundation) |
+| VFS Foundation | Establishes the common VFS infrastructure | In development |
+| Archive Foundation | Implements Theia NTFS and Theia NTRD on VFS Foundation | Planned |
+| Filesystem Read | Introduces filesystem read capabilities | Planned (0.21) |
+| Filesystem Write | Introduces filesystem write capabilities | Planned (0.22) |
+| Filesystem Complete | Completes the planned filesystem functionality | Planned (0.23) |
 
 ### Virtual Filesystem (VFS)
 
@@ -52,7 +55,7 @@ This separation is intended to provide:
 
 The VFS is not itself a persistent filesystem. It is the abstraction layer through which filesystem implementations are intended to be integrated into Theia OS.
 
-The initial VFS foundation is planned for version 0.20.
+The VFS Foundation stage is part of Theia OS 0.20 — Gina, the current development version. Current development is focused on VFS Foundation.
 
 ### Theia NTFS
 

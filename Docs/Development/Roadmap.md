@@ -37,7 +37,7 @@ No delivery dates are published.
 | 0.17 | Scheduler Foundation | — | Historical |
 | 0.18 | Syscalls Foundation & System API Foundation | — | Previous stable release |
 | 0.19 | Standway Foundation | Pequita | Latest stable release |
-| 0.20 | Filesystem Foundation | Gina | Planned |
+| 0.20 | VFS Foundation / Archive Foundation | Gina | In development |
 | 0.21 | Filesystem Read | Pelusa | Planned |
 | 0.22 | Filesystem Write | Loba | Planned |
 | 0.23 | Filesystem Complete | Camila | Planned |
@@ -296,7 +296,7 @@ Version 0.19 - Pequita is the latest stable release.
 
 Theia OS 0.18.1 is the previous stable release.
 
-See the [0.19 development announcement](Theia-OS-0.19-Development-Announcement.md).
+See the [0.20 development announcement](Theia-OS-0.20-Gina-Development-Announcement.md).
 
 ### 0.20 — Filesystem Foundation
 
@@ -325,7 +325,7 @@ No implementation or development progress is claimed at this stage.
 
 #### Presentation
 
-Version 0.21 is planned to introduce filesystem read capabilities, building on the foundations established in 0.20.
+Version 0.21 is planned to introduce filesystem read capabilities, building on the filesystem foundations established in 0.20.
 
 #### Development Notes
 
@@ -433,7 +433,7 @@ Before a planned area becomes a committed milestone, it must pass:
 - [Features](../Introduction/Features.md)
 - [Development Status](Development-Status.md)
 - [Version History](Version-History.md)
-- [0.19 Development Announcement](Theia-OS-0.19-Development-Announcement.md)
+- [0.20 Development Announcement](Theia-OS-0.20-Gina-Development-Announcement.md)
 - [Filesystem](../Components/Filesystem.md)
 - [HAL and Drivers](../Components/HAL-and-Drivers.md)
 

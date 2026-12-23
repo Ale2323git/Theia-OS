@@ -11,10 +11,7 @@ capacity. Tasks use it to exchange defined messages and to request and return
 results. A task that cannot proceed waits through the scheduler instead of
 polling.
 
-Access is based on ownership and explicit authorization. In the released 0.18
-system there is no global userland namespace for these channels. The 0.19
-Standway development line adds named channel publication and discovery for
-authorized tasks; it is integrated in Theia OS 0.19 as part of the Standway IPC module.
+Access is based on ownership and explicit authorization. In the released 0.18 system there is no global userland namespace for these channels. The 0.19 stable release adds named channel publication and discovery for authorized tasks as part of the Standway IPC module.
 
 ## Synchronization objects
 
@@ -49,7 +46,7 @@ system state.
 - [System Architecture](../Architecture/System-Architecture.md)
 - [Kernel Architecture](../Architecture/Kernel-Architecture.md)
 - [System API](../System-API/System-API.md)
-- [0.19 Development Announcement](../Development/Theia-OS-0.19-Development-Announcement.md)
+- [0.20 Development Announcement](../Development/Theia-OS-0.20-Gina-Development-Announcement.md)
 - [Mashel](Mashel.md)
 - [Process Management](Process-Management.md)
 

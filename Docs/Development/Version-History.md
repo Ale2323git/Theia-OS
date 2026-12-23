@@ -30,11 +30,9 @@ The recorded history distinguishes three development states:
 
 The latest completed development milestone is **0.19 — Pequita**.
 
-The latest stable release is **0.19 - Pequita**. Theia OS 0.18.1 is the previous stable release.
+The latest stable release is **0.19 — Pequita**. Theia OS 0.18.1 is the previous stable release.
 
-Version 0.19 - Pequita is the latest stable release. Version 0.19 - Pequita is the latest stable release.
-
-Versions 0.20 and later belong to the planned development roadmap.
+The current development version is **0.20 — Gina**. Versions after 0.20 belong to the planned development roadmap.
 
 ## Version Numbering and Subversions
 
@@ -384,13 +382,9 @@ These limitations are preserved in the development verification documentation.
 
 ### Release status
 
-Version 0.19 - Pequita is the latest stable release.
+Version 0.19 — Pequita is the latest stable release.
 
-Version 0.19 is a completed development milestone, but it is now the latest stable release.
-
-
-
-See the [0.19 Development Announcement](Theia-OS-0.19-Development-Announcement.md) and the [Development Status](Development-Status.md) for the corresponding public status information.
+See the [Development Status](Development-Status.md) for the corresponding public status information.
 
 ## Future Development Direction
 
@@ -400,7 +394,7 @@ They are planned milestones and must not be interpreted as completed development
 
 | Version | Codename | Milestone | Status |
 |---|---|---|---|
-| 0.20 | Gina | Filesystem Foundation | Planned |
+| 0.20 | Gina | VFS Foundation / Archive Foundation | In development |
 | 0.21 | Pelusa | Filesystem Read | Planned |
 | 0.22 | Loba | Filesystem Write | Planned |
 | 0.23 | Camila | Filesystem Complete | Planned |
@@ -408,28 +402,30 @@ They are planned milestones and must not be interpreted as completed development
 | 0.25 | Baran (proposed) | Drivers Foundation | Planned |
 | 0.26 | Mihriban (proposed) | HAL Foundation | Planned |
 
-### 0.20 — Gina: Filesystem Foundation
+### 0.20 — Gina: VFS Foundation and Archive Foundation
 
-Version 0.20 will establish the filesystem foundation of Theia OS.
+Version 0.20 is the current development version of Theia OS. Gina is organized into two public development stages.
 
-Its planned scope includes:
+**Stage 1 — VFS Foundation**
 
-- Initial Virtual Filesystem (VFS) foundation.
-- Initial Theia NTFS foundation.
-- Initial Theia NTRD foundation.
-- Filesystem architecture and integration foundations.
+VFS Foundation is the fundamental infrastructure for the Theia OS Virtual File System. Its objective is to establish the common architecture that will allow Theia OS to manage paths, mounts, objects, and filesystem providers.
 
-The VFS will provide the filesystem abstraction layer.
+**Stage 2 — Archive Foundation**
 
-Theia NTFS is intended to provide persistent storage, while Theia NTRD is intended to provide temporary RAMDisk-based storage.
+Archive Foundation will implement Theia OS's own filesystem systems:
 
-Both filesystem implementations are planned to coexist.
+- **Theia NTFS:** filesystem intended for persistent storage.
+- **Theia NTRD:** filesystem intended for temporary storage in RAM.
+
+Archive Foundation will build these systems on the infrastructure provided by VFS Foundation. Theia NTFS and Theia NTRD are planned to coexist as complementary storage systems. Theia NTRD is not a replacement for Theia NTFS.
+
+Current development is focused on VFS Foundation. A stage will be announced as available only after its implementation, audit, and validation work has been completed. No public release date is confirmed.
 
 ### 0.21 — Pelusa: Filesystem Read
 
 Version 0.21 will focus on filesystem read functionality.
 
-It will extend the foundations established in version 0.20 by introducing the planned read capabilities.
+It will extend the filesystem foundations established in version 0.20 by introducing the planned read capabilities.
 
 ### 0.22 — Loba: Filesystem Write
 
@@ -514,7 +510,7 @@ A development milestone recorded in this document does not automatically indicat
 
 Version **0.18.1** is the previous stable release.
 
-Version **0.19 — Pequita** has completed its defined development and validation milestones. Version 0.19 - Pequita is the latest stable release.
+Version **0.19 — Pequita** is the latest stable release. Version **0.20 — Gina** is the current development version.
 
 The public repository contains documentation and release artifacts. It does not distribute the private source code or buildable source trees.
 
@@ -532,7 +528,7 @@ Only documented and confirmed information is presented as established project hi
 
 - [Development Status](Development-Status.md)
 - [Roadmap](Roadmap.md)
-- [0.19 Development Announcement](Theia-OS-0.19-Development-Announcement.md)
+- [0.20 Development Announcement](Theia-OS-0.20-Gina-Development-Announcement.md)
 - [Features](../Introduction/Features.md)
 - [Architecture Overview](../Architecture/Overview.md)
 
