@@ -1,6 +1,6 @@
 # Standway API Reference
 
-This document describes the public Standway API for Theia OS 0.19 — Pequita.
+This document describes the public Standway API established in Theia OS 0.19 — Pequita and preserved in the current development line, Theia OS 0.20 — Gina.
 
 It covers the public header, types, constants, structures, and the 89 public functions across 11 modules.
 

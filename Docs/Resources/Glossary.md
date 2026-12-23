@@ -125,9 +125,7 @@ Tasks.
 Planned 0.24 milestone introducing Loader and Executor support.
 
 **Public Interface**
-The documented, stable surface of Standway that applications are intended to
-use. It is the contract between applications and the platform. Part of the 0.19
-development line; not released.
+The documented, stable surface of Standway that applications are intended to use. It is the contract between applications and the platform. Established in Theia OS 0.19 — Pequita.
 
 ## R
 
@@ -151,21 +149,18 @@ Counting synchronization object.
 
 **Specialized modules**
 Focused Standway components that implement distinct areas of the public
-interface. Part of the 0.19 development line; not released.
+interface. Established in Theia OS 0.19 — Pequita.
 
 **Standway**
-Application-facing API for 0.19, codename Pequita, pre-release preparation. It
+Application-facing API established in Theia OS 0.19 — Pequita. It
 sits above the System API and is intended to be consumed through `<standway.h>`.
-It is officially integrated in Theia OS 0.19. See [Standway documentation](../Standway/README.md).
+It is officially integrated in Theia OS 0.19 and remains part of the 0.20 — Gina development line. See [Standway documentation](../Standway/README.md).
 
 **Standway Foundation**
-The main objective of version 0.19: the completed and validated foundation for
-Standway. pre-release preparation; not released.
+The main objective of version 0.19: the completed and validated foundation for Standway.
 
 **Standway Runtime**
-The runtime environment that manages Standway state for an application and
-connects the public interface to the underlying services. Part of the 0.19
-development line; not released.
+The runtime environment that manages Standway state for an application and connects the public interface to the underlying services. Established in Theia OS 0.19 — Pequita.
 
 **System API**
 Authorized userland interface to kernel services. It has eight areas: System,
@@ -173,7 +168,7 @@ Diagnostics, Text Output, Memory, Handle, Task, Synchronization, and IPC.
 
 **System API Backend**
 The layer through which Standway reaches the authorized System API of the
-operating system. Part of the 0.19 development line; not released.
+operating system. Established in Theia OS 0.19 — Pequita.
 
 **System image**
 Separately loaded system component such as Init or Mashel.

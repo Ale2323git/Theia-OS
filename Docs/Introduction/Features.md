@@ -139,7 +139,7 @@ Their production boundaries preserve the separation between user applications an
 
 Version 0.19 - Pequita is the latest stable release.
 
-Version 0.19 is a completed development milestone, not yet a public release. No public release date has been announced.
+Version 0.19 — Pequita is the latest stable release. Theia OS 0.20 — Gina is currently in development; no public release date has been announced.
 
 ## Planned
 

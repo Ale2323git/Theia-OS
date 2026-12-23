@@ -4,7 +4,7 @@
 
 Standway is Theia OS's public application programming interface. It gives Ring 3 applications a stable, organized C interface for using operating-system services provided by Theia OS.
 
-With Theia OS 0.19 — Pequita, Standway is officially integrated into the operating system. It is no longer experimental. Its public contract is frozen for the 0.19 line: 89 public functions across 11 modules, with 15 permanent `SW_STATUS` values.
+With Theia OS 0.19 — Pequita (Standway Foundation), Standway is officially integrated into the operating system. It is no longer experimental. Its public contract is frozen: 89 public functions across 11 modules, with 15 permanent `SW_STATUS` values. Theia OS 0.20 — Gina is the version currently in development (Filesystem Foundation); Standway remains the independent application-facing API layer and its public contract is not changed by Gina's filesystem work.
 
 ## Role in Theia OS
 
@@ -43,8 +43,8 @@ Standway is:
 
 - a public C API;
 - an application-facing runtime interface;
-- the supported way for applications to use Theia OS services in 0.19;
-- a frozen public contract for the 0.19 line.
+- the supported way for applications to use Theia OS services;
+- a frozen public contract established in the 0.19 line.
 
 Standway is not:
 
@@ -187,7 +187,7 @@ The application context is managed by the runtime. It is not a public structure 
 
 ## Modules
 
-Standway 0.19 provides 11 public modules.
+Standway provides 11 public modules.
 
 | Module | ID | Purpose |
 | --- | ---: | --- |
@@ -233,7 +233,7 @@ The 15 permanent values are:
 | `SW_STATUS_END_OF_DATA` | `0x0000000D` | No more data is available |
 | `SW_STATUS_INTERNAL_ERROR` | `0x0000000E` | Internal error |
 
-These identifiers are permanent for the 0.19 contract.
+These identifiers are permanent for the established public contract.
 
 ## Error handling
 
@@ -256,7 +256,7 @@ The Core and Diagnostics modules expose the last error:
 
 ## Validation and limits
 
-Standway 0.19 passed the project's final audited validation matrix with 81/81 passing steps and zero failures. This includes production build/image checks, host validation, Theia/freestanding validation, legacy validation policy checks, and a production QEMU boot check.
+Standway passed the project's final audited validation matrix recorded for Theia OS 0.19 — Pequita with 81/81 passing steps and zero failures. This includes production build/image checks, host validation, Theia/freestanding validation, legacy validation policy checks, and a production QEMU boot check.
 
 Documented validation limitations remain important:
 
@@ -269,6 +269,6 @@ These limitations do not make Standway experimental; they are part of the docume
 
 ## Compatibility and source policy
 
-The public Standway contract is frozen for Theia OS 0.19. Future changes must preserve compatibility according to project rules.
+The public Standway contract established in Theia OS 0.19 — Pequita is frozen. Theia OS 0.20 — Gina and later versions may expand the capabilities available to applications without automatically altering Standway's public contracts. Future changes must preserve compatibility according to project rules.
 
 Theia OS is proprietary software. Public Standway documentation describes the public interface and observable contract only. It does not publish private kernel source, private Standway implementation source, internal build scripts, or internal debugging procedures.

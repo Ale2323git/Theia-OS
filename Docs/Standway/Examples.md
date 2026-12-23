@@ -1,6 +1,6 @@
 # Standway Examples
 
-These examples use the real public Standway API from Theia OS 0.19.
+These examples use the real public Standway API established in Theia OS 0.19 — Pequita and preserved in the current development line, Theia OS 0.20 — Gina.
 
 They are written for clarity. In a full application, check every returned `SW_STATUS` and handle failures appropriately.
 

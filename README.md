@@ -257,7 +257,7 @@ See [Build and Validation](Docs/Development/Build-and-Validation.md).
 | 0.17 | Scheduler Foundation | - | Historical |
 | 0.18 | System API Foundation & Syscalls Foundation Complete | - | Released |
 | 0.19 | Standway Foundation | Pequita | Latest stable release |
-| 0.20 | Filesystem Foundation | Gina | Planned |
+| 0.20 | Filesystem Foundation | Gina | In development |
 | 0.21 | Filesystem Read | Pelusa | Planned |
 | 0.22 | Filesystem Write | Loba | Planned |
 | 0.23 | Filesystem Complete | Camila | Planned |

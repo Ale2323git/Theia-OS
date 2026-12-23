@@ -112,16 +112,11 @@ The system schedules Tasks, not executables.
 
 ### What is the current release status?
 
-Version 0.18 System API Foundation is the latest completed and publicly released
-version. Version 0.19 — Pequita is officially under active development, with
-Standway Foundation as its main objective. It is not released, and no release
-date is announced.
+Version 0.19 — Pequita is the latest stable release. Version 0.20 — Gina (Filesystem Foundation) is currently in development. No public release date is announced.
 
-### What does the roadmap list after 0.18?
+### What does the roadmap list after 0.19?
 
-0.19 Standway, codename Pequita, is the latest stable release; next planned milestones include 0.20 Filesystem
-Foundation, 0.21–0.23 filesystem maturation, and 0.24 Program Foundation with
-Loader and Executor. No dates are published.
+0.20 — Gina (Filesystem Foundation) is the version currently in development. Planned follow-on milestones include 0.21-0.23 filesystem maturation and 0.24 Program Foundation with Loader and Executor. No dates are published.
 
 ### Where are images published?
 
