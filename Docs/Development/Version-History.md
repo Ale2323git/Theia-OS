@@ -34,7 +34,13 @@ The latest stable release is **0.19 - Pequita**. Theia OS 0.18.1 is the previous
 
 Version 0.19 - Pequita is the latest stable release. Its Standway Foundation milestone is complete and validated.
 
-Versions 0.20 and later belong to the planned development roadmap.
+The current development version is **0.20 - Gina**. Its first pre-release is **0.20 VFS Foundation**, which is in development and is not a stable release. Versions after 0.20 belong to the planned development roadmap.
+
+| Category | Version | Status |
+| --- | --- | --- |
+| Latest stable release | 0.19.0 Pequita | Stable |
+| Current development version | 0.20 Gina | In development |
+| Latest pre-release | 0.20 VFS Foundation | First pre-release |
 
 ## Version Numbering and Subversions
 
@@ -392,11 +398,11 @@ See the [0.19 Development Announcement](Theia-OS-0.19-Development-Announcement.m
 
 The following versions represent the established development roadmap after version 0.18.
 
-They are planned milestones and must not be interpreted as completed development work.
+Versions after 0.20 are planned milestones and must not be interpreted as completed development work. Version 0.20 is in development with its first pre-release available.
 
 | Version | Codename | Milestone | Status |
 |---|---|---|---|
-| 0.20 | Gina | Filesystem Foundation | Planned |
+| 0.20 | Gina | Filesystem Foundation (first pre-release: VFS Foundation) | In development |
 | 0.21 | Pelusa | Filesystem Read | Planned |
 | 0.22 | Loba | Filesystem Write | Planned |
 | 0.23 | Camila | Filesystem Complete | Planned |
@@ -406,9 +412,12 @@ They are planned milestones and must not be interpreted as completed development
 
 ### 0.20 — Gina: Filesystem Foundation
 
-Version 0.20 will establish the filesystem foundation of Theia OS.
+**Status:** In development
+**Latest pre-release:** 0.20 VFS Foundation (first pre-release)
 
-Its planned scope includes:
+The first pre-release of Theia OS 0.20 — Gina is available with the **VFS Foundation** milestone. It is a development pre-release, not a stable release, and it does not declare the VFS implementation or the 0.20 development cycle complete. Implementation, integration, testing, and validation are ongoing.
+
+The broader Filesystem Foundation scope for version 0.20 includes:
 
 - Initial Virtual Filesystem (VFS) foundation.
 - Initial Theia NTFS foundation.
@@ -419,7 +428,7 @@ The VFS will provide the filesystem abstraction layer.
 
 Theia NTFS is intended to provide persistent storage, while Theia NTRD is intended to provide temporary RAMDisk-based storage.
 
-Both filesystem implementations are planned to coexist.
+Both filesystem implementations are planned to coexist. Theia NTFS and Theia NTRD remain planned and are not implemented in this pre-release.
 
 ### 0.21 — Pelusa: Filesystem Read
 
@@ -510,7 +519,7 @@ A development milestone recorded in this document does not automatically indicat
 
 Version **0.18.1** is the previous stable release.
 
-Version **0.19 — Pequita** has completed its defined development and validation milestones. 
+Version **0.19.0 — Pequita** is the latest stable release and has completed its defined development and validation milestones. Version **0.20 — Gina** is the current development version; its latest pre-release is **0.20 VFS Foundation** (first pre-release), which is not a stable release.
 
 The public repository contains documentation and release artifacts. It does not distribute the private source code or buildable source trees.
 
@@ -529,6 +538,7 @@ Only documented and confirmed information is presented as established project hi
 - [Development Status](Development-Status.md)
 - [Roadmap](Roadmap.md)
 - [0.19 Development Announcement](Theia-OS-0.19-Development-Announcement.md)
+- [0.20 Gina First Pre-release](Theia-OS-0.20-Gina-VFS-Foundation-Pre-Release.md)
 - [Features](../Introduction/Features.md)
 - [Architecture Overview](../Architecture/Overview.md)
 

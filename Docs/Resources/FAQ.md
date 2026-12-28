@@ -112,11 +112,11 @@ The system schedules Tasks, not executables.
 
 ### What is the current release status?
 
-Version 0.19 — Pequita is the latest stable release. Version 0.20 — Gina (Filesystem Foundation) is currently in development. No public release date is announced.
+Version 0.19 — Pequita is the latest stable release. Version 0.20 — Gina (Filesystem Foundation) is currently in development. Its first pre-release is **VFS Foundation**, which is not a stable release; implementation, integration, testing, and validation are ongoing. No public release date is announced.
 
 ### What does the roadmap list after 0.19?
 
-0.20 — Gina (Filesystem Foundation) is the version currently in development. Planned follow-on milestones include 0.21-0.23 filesystem maturation and 0.24 Program Foundation with Loader and Executor. No dates are published.
+0.20 — Gina (Filesystem Foundation) is the version currently in development, with VFS Foundation available as its first pre-release. Planned follow-on milestones include 0.21-0.23 filesystem maturation and 0.24 Program Foundation with Loader and Executor. No dates are published.
 
 ### Where are images published?
 

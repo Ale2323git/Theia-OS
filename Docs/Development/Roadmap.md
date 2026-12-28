@@ -4,6 +4,12 @@ This roadmap records the public version order, development history, and planning
 
 No delivery dates are published.
 
+| Category | Version | Status |
+| --- | --- | --- |
+| Latest stable release | 0.19.0 Pequita | Stable |
+| Current development version | 0.20 Gina | In development |
+| Latest pre-release | 0.20 VFS Foundation | First pre-release |
+
 ## Planning principles
 
 1. Finish the foundation before expanding it.
@@ -37,7 +43,7 @@ No delivery dates are published.
 | 0.17 | Scheduler Foundation | — | Historical |
 | 0.18 | Syscalls Foundation & System API Foundation | — | Latest public release |
 | 0.19 | Standway Foundation | Pequita | Latest stable release |
-| 0.20 | Filesystem Foundation | Gina | Planned |
+| 0.20 | Filesystem Foundation (first pre-release: VFS Foundation) | Gina | In development |
 | 0.21 | Filesystem Read | Pelusa | Planned |
 | 0.22 | Filesystem Write | Loba | Planned |
 | 0.23 | Filesystem Complete | Camila | Planned |
@@ -294,27 +300,27 @@ Production QEMU boot validation confirmed that the kernel booted, Mufasa started
 
 Version 0.19 - Pequita is the latest stable release. Version 0.18.1 remains the previous stable release.
 
-See the [0.19 development announcement](Theia-OS-0.19-Development-Announcement.md).
+See the [0.19 development announcement](Theia-OS-0.19-Development-Announcement.md) and the [0.20 Gina first pre-release announcement](Theia-OS-0.20-Gina-VFS-Foundation-Pre-Release.md).
 
 ### 0.20 — Filesystem Foundation
 
 **Codename:** Gina  
-**Status:** Planned
+**Status:** In development (first pre-release: VFS Foundation)
 
 #### Presentation
 
-Version 0.20 is planned to establish the Virtual Filesystem (VFS) and the foundations of both Theia NTFS and Theia NTRD.
+Version 0.20 is in development to establish the Virtual Filesystem (VFS) and the foundations of both Theia NTFS and Theia NTRD. Its first pre-release, **VFS Foundation**, is available as a development pre-release and is not a stable release. Implementation, integration, testing, and validation are ongoing; the VFS implementation and the 0.20 development cycle are not complete.
 
 #### Planned filesystem components
 
 - **Theia NTFS:** Persistent filesystem.
 - **Theia NTRD:** Temporary RAMDisk.
 
-Both filesystems are intended to coexist. Theia NTRD is not a replacement for Theia NTFS.
+Both filesystems are intended to coexist. Theia NTRD is not a replacement for Theia NTFS. Neither is implemented in the stable 0.19.0 Pequita release or in the VFS Foundation pre-release.
 
 #### Development Notes
 
-No implementation or development progress is claimed at this stage.
+No stable 0.20 release is announced, and no public release date is confirmed. See the [0.20 Gina first pre-release announcement](Theia-OS-0.20-Gina-VFS-Foundation-Pre-Release.md).
 
 ### 0.21 — Filesystem Read
 
@@ -432,6 +438,7 @@ Before a planned area becomes a committed milestone, it must pass:
 - [Development Status](Development-Status.md)
 - [Version History](Version-History.md)
 - [0.19 Development Announcement](Theia-OS-0.19-Development-Announcement.md)
+- [0.20 Gina First Pre-release](Theia-OS-0.20-Gina-VFS-Foundation-Pre-Release.md)
 - [Filesystem](../Components/Filesystem.md)
 - [HAL and Drivers](../Components/HAL-and-Drivers.md)
 

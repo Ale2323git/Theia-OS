@@ -8,9 +8,11 @@
 
 **An independent operating system built from the ground up.**
 
-**Version 0.18.1 - Latest public stable release · Proprietary software**
+**Version 0.18.1 - Previous stable release · Proprietary software**
 
 **Version 0.19 - Pequita - Standway Foundation - Latest stable release**
+
+**Version 0.20 Gina - First pre-release: VFS Foundation - In development (not a stable release)**
 
 Theia OS is an independent operating system with its own kernel, native boot
 path, system architecture, System API, and user environment. It is not a Linux
@@ -44,6 +46,8 @@ source tree. Bootable images are distributed through
 | Storage | Theia NTFS planned as the primary persistent filesystem |
 | Latest stable release | 0.19 - Pequita |
 | Previous stable release | 0.18.1 |
+| Current development version | 0.20 - Gina (in development) |
+| Latest pre-release | 0.20 - VFS Foundation (first pre-release) |
 | Application API | Standway (89 public functions, 11 modules) |
 | Maturity | Foundational; not production-ready |
 | Source | Private; no source distribution |
@@ -195,6 +199,22 @@ Theia OS 0.18.1 is the previous stable release.
 
 See the [0.19 development announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) and [Development Status](Docs/Development/Development-Status.md).
 
+## Current development: Theia OS 0.20 Gina — First pre-release: VFS Foundation
+
+The first pre-release of Theia OS 0.20 — Gina is available. Its milestone is **VFS Foundation**, the common infrastructure for the Theia OS Virtual File System (VFS).
+
+| Category | Version | Status |
+| --- | --- | --- |
+| Latest stable release | 0.19.0 Pequita | Stable |
+| Current development version | 0.20 Gina | In development |
+| Latest pre-release | 0.20 VFS Foundation | First pre-release |
+
+Theia OS 0.20 — Gina remains under active development. The VFS Foundation pre-release is **not a stable release**; implementation, integration, testing, and validation of VFS Foundation and the 0.20 line are ongoing. It does not declare the VFS implementation or the 0.20 development cycle complete.
+
+Under the broader Gina Filesystem Foundation objective, **Archive Foundation** (Theia NTFS for persistent storage and Theia NTRD for temporary storage in RAM) remains planned and is not part of this pre-release. Gina's filesystem work does not change the existing Standway public contract. No stable 0.20 release image is announced and no public release date is confirmed.
+
+See the [0.20 Gina first pre-release announcement](Docs/Development/Theia-OS-0.20-Gina-VFS-Foundation-Pre-Release.md) and [Development Status](Docs/Development/Development-Status.md).
+
 ## Architecture overview
 
 1. **Firmware and native boot.** The firmware starts the Theia boot path, which
@@ -257,7 +277,7 @@ See [Build and Validation](Docs/Development/Build-and-Validation.md).
 | 0.17 | Scheduler Foundation | - | Historical |
 | 0.18 | System API Foundation & Syscalls Foundation Complete | - | Released |
 | 0.19 | Standway Foundation | Pequita | Latest stable release |
-| 0.20 | Filesystem Foundation | Gina | In development |
+| 0.20 | Filesystem Foundation (first pre-release: VFS Foundation) | Gina | In development |
 | 0.21 | Filesystem Read | Pelusa | Planned |
 | 0.22 | Filesystem Write | Loba | Planned |
 | 0.23 | Filesystem Complete | Camila | Planned |
@@ -297,6 +317,7 @@ For a practical overview, see
 | Installation | [Running Theia OS](Docs/Installation/Running-Theia-OS.md) | Booting a published image |
 | Development | [Development Status](Docs/Development/Development-Status.md) | Maturity, evidence, and limits |
 | Development | [0.19 Development Announcement](Docs/Development/Theia-OS-0.19-Development-Announcement.md) | 0.19 stable release status and verified Standway progress |
+| Development | [0.20 Gina First Pre-release](Docs/Development/Theia-OS-0.20-Gina-VFS-Foundation-Pre-Release.md) | VFS Foundation pre-release status and ongoing development |
 | Development | [Build and Validation](Docs/Development/Build-and-Validation.md) | General statement about the internal build process |
 | Development | [Roadmap](Docs/Development/Roadmap.md) | Version order and planning principles |
 | Development | [Version History](Docs/Development/Version-History.md) | Recorded milestones |

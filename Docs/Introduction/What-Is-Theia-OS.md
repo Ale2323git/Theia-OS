@@ -23,6 +23,8 @@ platform.
 | Task model | The system schedules Tasks, not executables |
 | Filesystem | Theia NTFS planned for persistent storage; Theia NTRD planned for temporary files |
 | Latest stable release | 0.19 - Pequita |
+| Current development version | 0.20 - Gina (in development) |
+| Latest pre-release | 0.20 - VFS Foundation (first pre-release) |
 | Previous stable release | 0.18.1 |
 | Source | Private; no source tree is published |
 
@@ -95,6 +97,8 @@ Theia NTFS, Theia NTRD, Program Foundation, a native
 application ecosystem, a graphical desktop, Ring 1/Ring 2 availability, Mihriban,
 and HAL Foundation are planned or deferred, not part of the documented 0.18
 capabilities.
+
+Theia OS 0.20 — Gina is in active development. Its first pre-release is **VFS Foundation**, a development pre-release that is not a stable release; implementation, integration, testing, and validation are ongoing.
 
 See [Features](Features.md) and
 [Development Status](../Development/Development-Status.md) for the full status

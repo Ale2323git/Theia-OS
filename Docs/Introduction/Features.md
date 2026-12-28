@@ -1,6 +1,6 @@
 # Features
 
-This page describes Theia OS as of the latest stable release, **0.19 - Pequita**. Theia OS 0.18.1 is the previous stable release.
+This page describes Theia OS as of the latest stable release, **0.19 - Pequita**. Theia OS 0.18.1 is the previous stable release. Theia OS **0.20 - Gina** is in development, with **VFS Foundation** available as its first pre-release.
 
 It separates publicly released capabilities from capabilities implemented and validated in the 0.19 development line, limited validation, planned work, deferred decisions, and absent features.
 
@@ -139,11 +139,11 @@ Their production boundaries preserve the separation between user applications an
 
 Version 0.19 - Pequita is the latest stable release.
 
-Version 0.19 — Pequita is the latest stable release. Theia OS 0.20 — Gina is currently in development; no public release date has been announced.
+Version 0.19 — Pequita is the latest stable release. Theia OS 0.20 — Gina is currently in development; its first pre-release is **VFS Foundation**, which is not a stable release. Implementation, integration, testing, and validation are ongoing, and no public release date has been announced.
 
 ## Planned
 
-- **0.20 - Gina: Filesystem Foundation.** Initial VFS, Theia NTFS, and Theia NTRD foundations. Not implemented.
+- **0.20 - Gina: Filesystem Foundation.** First pre-release: VFS Foundation (in development, not a stable release and not a complete VFS). Theia NTFS and Theia NTRD foundations remain planned and not implemented.
 - **0.21 - Pelusa: Filesystem Read.** Planned filesystem read functionality.
 - **0.22 - Loba: Filesystem Write.** Planned filesystem write functionality.
 - **0.23 - Camila: Filesystem Complete.** Planned completion of filesystem functionality.
@@ -176,6 +176,7 @@ Version 0.19 — Pequita is the latest stable release. Theia OS 0.20 — Gina is
 - [Roadmap](../Development/Roadmap.md)
 - [System API](../System-API/System-API.md)
 - [0.19 Development Announcement](../Development/Theia-OS-0.19-Development-Announcement.md)
+- [0.20 Gina First Pre-release](../Development/Theia-OS-0.20-Gina-VFS-Foundation-Pre-Release.md)
 - [Build and Validation](../Development/Build-and-Validation.md)
 
 ---

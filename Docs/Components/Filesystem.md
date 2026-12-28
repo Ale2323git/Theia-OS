@@ -12,6 +12,8 @@ No filesystem capabilities should be inferred from the existence of the bootable
 
 This document distinguishes the verified capabilities of the 0.18 release from the planned filesystem architecture and future development milestones.
 
+Theia OS 0.20 — Gina is in development. Its first pre-release is **VFS Foundation**, which is a development pre-release and not a stable release. Implementation, integration, testing, and validation of the VFS and the 0.20 line are ongoing; a complete VFS, Theia NTFS, and Theia NTRD are not implemented in the stable 0.19.0 Pequita release or in this pre-release.
+
 ## Planned Architecture
 
 The filesystem architecture is planned to introduce three fundamental components:
@@ -26,10 +28,10 @@ These components have different responsibilities and are designed to coexist.
 
 | Component | Role | Status |
 | --- | --- | --- |
-| Virtual Filesystem (VFS) | Common filesystem abstraction layer | Planned |
+| Virtual Filesystem (VFS) | Common filesystem abstraction layer | In development (first pre-release: VFS Foundation) |
 | Theia NTFS | Primary persistent filesystem | Planned |
 | Theia NTRD | Temporary filesystem for transient files | Planned |
-| Filesystem Foundation | Establishes the VFS and initial filesystem foundations | Planned |
+| Filesystem Foundation | Establishes the VFS and initial filesystem foundations | In development (first pre-release: VFS Foundation) |
 | Filesystem Read | Introduces filesystem read capabilities | Planned |
 | Filesystem Write | Introduces filesystem write capabilities | Planned |
 | Filesystem Complete | Completes the planned filesystem foundation and functionality | Planned |
@@ -52,7 +54,7 @@ This separation is intended to provide:
 
 The VFS is not itself a persistent filesystem. It is the abstraction layer through which filesystem implementations are intended to be integrated into Theia OS.
 
-The initial VFS foundation is planned for version 0.20.
+The initial VFS foundation is the milestone of the first version 0.20 pre-release, VFS Foundation. It remains in development, not a stable release and not a completed VFS implementation.
 
 ### Theia NTFS
 
@@ -111,8 +113,9 @@ Each milestone introduces a progressively more complete part of the filesystem a
 ### Version 0.20 — Gina
 
 **Milestone:** Filesystem Foundation
+**Status:** In development (first pre-release: VFS Foundation)
 
-Version 0.20 will establish the architectural foundations of the Theia OS filesystem.
+Version 0.20 is under active development to establish the architectural foundations of the Theia OS filesystem. Its first pre-release is VFS Foundation, which is not a stable release; implementation, integration, testing, and validation are ongoing.
 
 Its primary objective is to introduce the VFS and establish the initial foundations of both filesystem implementations.
 
@@ -207,15 +210,16 @@ The absence of a persistent filesystem is consistent with the published Theia OS
 
 The published 0.18 release does not establish the existence of the planned VFS, Theia NTFS, or Theia NTRD.
 
-All filesystem components and milestones described in this document are planned architecture and future development direction.
+Except for the in-development VFS Foundation pre-release announced above, the filesystem components and milestones described in this document are planned architecture and future development direction.
 
-Their inclusion in this document must not be interpreted as evidence of implementation, completion, or availability.
+Their inclusion in this document must not be interpreted as evidence of a complete VFS, a stable 0.20 release, or implemented Theia NTFS/Theia NTRD storage.
 
 No delivery dates are established for the planned filesystem work.
 
 ## Related Documentation
 
 - [Roadmap](../Development/Roadmap.md)
+- [0.20 Gina First Pre-release](../Development/Theia-OS-0.20-Gina-VFS-Foundation-Pre-Release.md)
 - [Features](../Introduction/Features.md)
 - [Architecture Overview](../Architecture/Overview.md)
 - [Memory Management](Memory-Management.md)

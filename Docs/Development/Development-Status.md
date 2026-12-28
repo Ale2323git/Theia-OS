@@ -1,6 +1,31 @@
 # Development Status
 
-Theia OS **0.19 - Pequita** is the latest stable release. Theia OS **0.18.1** is the previous stable release.
+Theia OS **0.19 - Pequita** is the latest stable release. Theia OS **0.18.1** is the previous stable release. The first pre-release of Theia OS **0.20 - Gina** is available: **VFS Foundation**.
+
+| Category | Version | Status |
+| --- | --- | --- |
+| Latest stable release | 0.19.0 Pequita | Stable |
+| Current development version | 0.20 Gina | In development |
+| Latest pre-release | 0.20 VFS Foundation | First pre-release |
+
+## Current development - 0.20 Gina (first pre-release: VFS Foundation)
+
+| Item | Status |
+| --- | --- |
+| Version line | 0.20 |
+| Codename | Gina |
+| Objective | Filesystem Foundation |
+| Latest pre-release | 0.20 VFS Foundation (first pre-release) |
+| Development status | In development; not a stable release |
+| Ongoing work | Implementation, integration, testing, and validation |
+| Planned follow-on | Archive Foundation (Theia NTFS and Theia NTRD) |
+| Public release date | Not confirmed |
+
+Theia OS 0.20 — Gina remains under active development. Its first pre-release, **VFS Foundation**, is available as a development pre-release and is not a stable release. VFS Foundation concerns the common infrastructure for the Theia OS Virtual File System (VFS).
+
+This pre-release does not declare the VFS implementation or the 0.20 development cycle complete. Implementation, integration, testing, and validation are ongoing. Archive Foundation, Theia NTFS, and Theia NTRD remain planned and are not implemented in this pre-release or in the stable 0.19.0 Pequita release.
+
+See the [0.20 Gina first pre-release announcement](Theia-OS-0.20-Gina-VFS-Foundation-Pre-Release.md).
 
 ## Latest stable release - 0.19 Pequita
 
@@ -228,11 +253,12 @@ The 0.19 validation evidence supports the 0.19 stable release record. It does no
 
 - Keep public documentation aligned with the latest stable release, 0.19.
 - Document 0.19 as the latest stable release and 0.18.1 as the previous stable release.
+- Document 0.20 Gina as in development and 0.20 VFS Foundation as its first pre-release, not a stable release.
 - Preserve the distinction between development validation and published-image verification.
 - Extend hardware validation where possible.
 - Preserve the public System API and Standway boundaries.
 - Maintain clear distinction between implemented, planned, deferred, and historical items.
-- Document 0.20+ work without presenting planned capabilities as implemented.
+- Document 0.20+ work without presenting planned capabilities or pre-releases as completed stable releases.
 
 ## Related documentation
 
@@ -241,6 +267,7 @@ The 0.19 validation evidence supports the 0.19 stable release record. It does no
 - [Roadmap](Roadmap.md)
 - [Version History](Version-History.md)
 - [0.19 Development Announcement](Theia-OS-0.19-Development-Announcement.md)
+- [0.20 Gina First Pre-release](Theia-OS-0.20-Gina-VFS-Foundation-Pre-Release.md)
 - [Architecture Overview](../Architecture/Overview.md)
 
 ---
